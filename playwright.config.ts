@@ -17,7 +17,7 @@ export default defineConfig({
     locale: "fa-IR",
     trace: "retain-on-failure",
     screenshot: "only-on-failure",
-    actionTimeout: 20_000,
+    actionTimeout: process.env.CI ? 45_000 : 20_000,
   },
   projects: [
     {

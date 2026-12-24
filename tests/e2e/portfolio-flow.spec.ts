@@ -74,7 +74,6 @@ test.describe("Portfolio engine — website project lifecycle", () => {
     await page.getByRole("button", { name: "ذخیره پیش‌نویس" }).click();
     await expect(page).toHaveURL(/\/admin\/portfolio\/[a-z0-9]+\?created=1/, { timeout: 30_000 });
     await expect(page.getByText("ویرایش محصول دیجیتال")).toBeVisible();
-    await page.waitForLoadState("networkidle");
     await expect(page.getByText("پیش‌نویس پروژه ذخیره شد")).toBeVisible();
     await expect(page.locator("#p-title")).toHaveValue(title);
     const editUrl = page.url().split("?")[0];
