@@ -1,0 +1,1457 @@
+{
+  "generatedAt": "2026-12-24T12:01:55.544Z",
+  "base": "http://127.0.0.1:3300",
+  "viewports": [
+    "360x800",
+    "390x844",
+    "430x932",
+    "768x1024",
+    "1024x768",
+    "1280x900",
+    "1440x1000",
+    "1920x1080"
+  ],
+  "pageCount": 18,
+  "shots": [
+    {
+      "page": "01-home",
+      "viewport": "360x800",
+      "url": "/",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/01-home.png"
+    },
+    {
+      "page": "02-about",
+      "viewport": "360x800",
+      "url": "/about",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/02-about.png"
+    },
+    {
+      "page": "03-services",
+      "viewport": "360x800",
+      "url": "/services",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/03-services.png"
+    },
+    {
+      "page": "04-service-detail",
+      "viewport": "360x800",
+      "url": "/services/website-design",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/04-service-detail.png"
+    },
+    {
+      "page": "05-industries",
+      "viewport": "360x800",
+      "url": "/industries",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/05-industries.png"
+    },
+    {
+      "page": "06-process",
+      "viewport": "360x800",
+      "url": "/process",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/06-process.png"
+    },
+    {
+      "page": "07-portfolio",
+      "viewport": "360x800",
+      "url": "/portfolio",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/07-portfolio.png"
+    },
+    {
+      "page": "08-case-study",
+      "viewport": "360x800",
+      "url": "/portfolio/arka-architecture",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/08-case-study.png"
+    },
+    {
+      "page": "09-contact",
+      "viewport": "360x800",
+      "url": "/contact",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/09-contact.png"
+    },
+    {
+      "page": "10-consultation",
+      "viewport": "360x800",
+      "url": "/consultation",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/10-consultation.png"
+    },
+    {
+      "page": "11-faq",
+      "viewport": "360x800",
+      "url": "/faq",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/11-faq.png"
+    },
+    {
+      "page": "12-blog",
+      "viewport": "360x800",
+      "url": "/blog",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/12-blog.png"
+    },
+    {
+      "page": "13-blog-post",
+      "viewport": "360x800",
+      "url": "/blog/why-admin-panel-matters",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/13-blog-post.png"
+    },
+    {
+      "page": "14-privacy",
+      "viewport": "360x800",
+      "url": "/privacy",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/14-privacy.png"
+    },
+    {
+      "page": "15-admin-dashboard",
+      "viewport": "360x800",
+      "url": "/admin",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/15-admin-dashboard.png"
+    },
+    {
+      "page": "16-admin-portfolio-new",
+      "viewport": "360x800",
+      "url": "/admin/portfolio/new",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/16-admin-portfolio-new.png"
+    },
+    {
+      "page": "17-admin-media",
+      "viewport": "360x800",
+      "url": "/admin/media",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/17-admin-media.png"
+    },
+    {
+      "page": "18-admin-leads",
+      "viewport": "360x800",
+      "url": "/admin/leads",
+      "status": 200,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false,
+      "file": "docs/visual-qa/360x800/18-admin-leads.png"
+    },
+    {
+      "page": "01-home",
+      "viewport": "390x844",
+      "url": "/",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/01-home.png"
+    },
+    {
+      "page": "02-about",
+      "viewport": "390x844",
+      "url": "/about",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/02-about.png"
+    },
+    {
+      "page": "03-services",
+      "viewport": "390x844",
+      "url": "/services",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/03-services.png"
+    },
+    {
+      "page": "04-service-detail",
+      "viewport": "390x844",
+      "url": "/services/website-design",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/04-service-detail.png"
+    },
+    {
+      "page": "05-industries",
+      "viewport": "390x844",
+      "url": "/industries",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/05-industries.png"
+    },
+    {
+      "page": "06-process",
+      "viewport": "390x844",
+      "url": "/process",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/06-process.png"
+    },
+    {
+      "page": "07-portfolio",
+      "viewport": "390x844",
+      "url": "/portfolio",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/07-portfolio.png"
+    },
+    {
+      "page": "08-case-study",
+      "viewport": "390x844",
+      "url": "/portfolio/arka-architecture",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/08-case-study.png"
+    },
+    {
+      "page": "09-contact",
+      "viewport": "390x844",
+      "url": "/contact",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/09-contact.png"
+    },
+    {
+      "page": "10-consultation",
+      "viewport": "390x844",
+      "url": "/consultation",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/10-consultation.png"
+    },
+    {
+      "page": "11-faq",
+      "viewport": "390x844",
+      "url": "/faq",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/11-faq.png"
+    },
+    {
+      "page": "12-blog",
+      "viewport": "390x844",
+      "url": "/blog",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/12-blog.png"
+    },
+    {
+      "page": "13-blog-post",
+      "viewport": "390x844",
+      "url": "/blog/why-admin-panel-matters",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/13-blog-post.png"
+    },
+    {
+      "page": "14-privacy",
+      "viewport": "390x844",
+      "url": "/privacy",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/14-privacy.png"
+    },
+    {
+      "page": "15-admin-dashboard",
+      "viewport": "390x844",
+      "url": "/admin",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/15-admin-dashboard.png"
+    },
+    {
+      "page": "16-admin-portfolio-new",
+      "viewport": "390x844",
+      "url": "/admin/portfolio/new",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/16-admin-portfolio-new.png"
+    },
+    {
+      "page": "17-admin-media",
+      "viewport": "390x844",
+      "url": "/admin/media",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/17-admin-media.png"
+    },
+    {
+      "page": "18-admin-leads",
+      "viewport": "390x844",
+      "url": "/admin/leads",
+      "status": 200,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "file": "docs/visual-qa/390x844/18-admin-leads.png"
+    },
+    {
+      "page": "01-home",
+      "viewport": "430x932",
+      "url": "/",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/01-home.png"
+    },
+    {
+      "page": "02-about",
+      "viewport": "430x932",
+      "url": "/about",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/02-about.png"
+    },
+    {
+      "page": "03-services",
+      "viewport": "430x932",
+      "url": "/services",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/03-services.png"
+    },
+    {
+      "page": "04-service-detail",
+      "viewport": "430x932",
+      "url": "/services/website-design",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/04-service-detail.png"
+    },
+    {
+      "page": "05-industries",
+      "viewport": "430x932",
+      "url": "/industries",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/05-industries.png"
+    },
+    {
+      "page": "06-process",
+      "viewport": "430x932",
+      "url": "/process",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/06-process.png"
+    },
+    {
+      "page": "07-portfolio",
+      "viewport": "430x932",
+      "url": "/portfolio",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/07-portfolio.png"
+    },
+    {
+      "page": "08-case-study",
+      "viewport": "430x932",
+      "url": "/portfolio/arka-architecture",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/08-case-study.png"
+    },
+    {
+      "page": "09-contact",
+      "viewport": "430x932",
+      "url": "/contact",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/09-contact.png"
+    },
+    {
+      "page": "10-consultation",
+      "viewport": "430x932",
+      "url": "/consultation",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/10-consultation.png"
+    },
+    {
+      "page": "11-faq",
+      "viewport": "430x932",
+      "url": "/faq",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/11-faq.png"
+    },
+    {
+      "page": "12-blog",
+      "viewport": "430x932",
+      "url": "/blog",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/12-blog.png"
+    },
+    {
+      "page": "13-blog-post",
+      "viewport": "430x932",
+      "url": "/blog/why-admin-panel-matters",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/13-blog-post.png"
+    },
+    {
+      "page": "14-privacy",
+      "viewport": "430x932",
+      "url": "/privacy",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/14-privacy.png"
+    },
+    {
+      "page": "15-admin-dashboard",
+      "viewport": "430x932",
+      "url": "/admin",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/15-admin-dashboard.png"
+    },
+    {
+      "page": "16-admin-portfolio-new",
+      "viewport": "430x932",
+      "url": "/admin/portfolio/new",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/16-admin-portfolio-new.png"
+    },
+    {
+      "page": "17-admin-media",
+      "viewport": "430x932",
+      "url": "/admin/media",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/17-admin-media.png"
+    },
+    {
+      "page": "18-admin-leads",
+      "viewport": "430x932",
+      "url": "/admin/leads",
+      "status": 200,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "file": "docs/visual-qa/430x932/18-admin-leads.png"
+    },
+    {
+      "page": "01-home",
+      "viewport": "768x1024",
+      "url": "/",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/01-home.png"
+    },
+    {
+      "page": "02-about",
+      "viewport": "768x1024",
+      "url": "/about",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/02-about.png"
+    },
+    {
+      "page": "03-services",
+      "viewport": "768x1024",
+      "url": "/services",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/03-services.png"
+    },
+    {
+      "page": "04-service-detail",
+      "viewport": "768x1024",
+      "url": "/services/website-design",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/04-service-detail.png"
+    },
+    {
+      "page": "05-industries",
+      "viewport": "768x1024",
+      "url": "/industries",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/05-industries.png"
+    },
+    {
+      "page": "06-process",
+      "viewport": "768x1024",
+      "url": "/process",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/06-process.png"
+    },
+    {
+      "page": "07-portfolio",
+      "viewport": "768x1024",
+      "url": "/portfolio",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/07-portfolio.png"
+    },
+    {
+      "page": "08-case-study",
+      "viewport": "768x1024",
+      "url": "/portfolio/arka-architecture",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/08-case-study.png"
+    },
+    {
+      "page": "09-contact",
+      "viewport": "768x1024",
+      "url": "/contact",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/09-contact.png"
+    },
+    {
+      "page": "10-consultation",
+      "viewport": "768x1024",
+      "url": "/consultation",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/10-consultation.png"
+    },
+    {
+      "page": "11-faq",
+      "viewport": "768x1024",
+      "url": "/faq",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/11-faq.png"
+    },
+    {
+      "page": "12-blog",
+      "viewport": "768x1024",
+      "url": "/blog",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/12-blog.png"
+    },
+    {
+      "page": "13-blog-post",
+      "viewport": "768x1024",
+      "url": "/blog/why-admin-panel-matters",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/13-blog-post.png"
+    },
+    {
+      "page": "14-privacy",
+      "viewport": "768x1024",
+      "url": "/privacy",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/14-privacy.png"
+    },
+    {
+      "page": "15-admin-dashboard",
+      "viewport": "768x1024",
+      "url": "/admin",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/15-admin-dashboard.png"
+    },
+    {
+      "page": "16-admin-portfolio-new",
+      "viewport": "768x1024",
+      "url": "/admin/portfolio/new",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/16-admin-portfolio-new.png"
+    },
+    {
+      "page": "17-admin-media",
+      "viewport": "768x1024",
+      "url": "/admin/media",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/17-admin-media.png"
+    },
+    {
+      "page": "18-admin-leads",
+      "viewport": "768x1024",
+      "url": "/admin/leads",
+      "status": 200,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "file": "docs/visual-qa/768x1024/18-admin-leads.png"
+    },
+    {
+      "page": "01-home",
+      "viewport": "1024x768",
+      "url": "/",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/01-home.png"
+    },
+    {
+      "page": "02-about",
+      "viewport": "1024x768",
+      "url": "/about",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/02-about.png"
+    },
+    {
+      "page": "03-services",
+      "viewport": "1024x768",
+      "url": "/services",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/03-services.png"
+    },
+    {
+      "page": "04-service-detail",
+      "viewport": "1024x768",
+      "url": "/services/website-design",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/04-service-detail.png"
+    },
+    {
+      "page": "05-industries",
+      "viewport": "1024x768",
+      "url": "/industries",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/05-industries.png"
+    },
+    {
+      "page": "06-process",
+      "viewport": "1024x768",
+      "url": "/process",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/06-process.png"
+    },
+    {
+      "page": "07-portfolio",
+      "viewport": "1024x768",
+      "url": "/portfolio",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/07-portfolio.png"
+    },
+    {
+      "page": "08-case-study",
+      "viewport": "1024x768",
+      "url": "/portfolio/arka-architecture",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/08-case-study.png"
+    },
+    {
+      "page": "09-contact",
+      "viewport": "1024x768",
+      "url": "/contact",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/09-contact.png"
+    },
+    {
+      "page": "10-consultation",
+      "viewport": "1024x768",
+      "url": "/consultation",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/10-consultation.png"
+    },
+    {
+      "page": "11-faq",
+      "viewport": "1024x768",
+      "url": "/faq",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/11-faq.png"
+    },
+    {
+      "page": "12-blog",
+      "viewport": "1024x768",
+      "url": "/blog",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/12-blog.png"
+    },
+    {
+      "page": "13-blog-post",
+      "viewport": "1024x768",
+      "url": "/blog/why-admin-panel-matters",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/13-blog-post.png"
+    },
+    {
+      "page": "14-privacy",
+      "viewport": "1024x768",
+      "url": "/privacy",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/14-privacy.png"
+    },
+    {
+      "page": "15-admin-dashboard",
+      "viewport": "1024x768",
+      "url": "/admin",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/15-admin-dashboard.png"
+    },
+    {
+      "page": "16-admin-portfolio-new",
+      "viewport": "1024x768",
+      "url": "/admin/portfolio/new",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/16-admin-portfolio-new.png"
+    },
+    {
+      "page": "17-admin-media",
+      "viewport": "1024x768",
+      "url": "/admin/media",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/17-admin-media.png"
+    },
+    {
+      "page": "18-admin-leads",
+      "viewport": "1024x768",
+      "url": "/admin/leads",
+      "status": 200,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": false,
+      "file": "docs/visual-qa/1024x768/18-admin-leads.png"
+    },
+    {
+      "page": "01-home",
+      "viewport": "1280x900",
+      "url": "/",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/01-home.png"
+    },
+    {
+      "page": "02-about",
+      "viewport": "1280x900",
+      "url": "/about",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/02-about.png"
+    },
+    {
+      "page": "03-services",
+      "viewport": "1280x900",
+      "url": "/services",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/03-services.png"
+    },
+    {
+      "page": "04-service-detail",
+      "viewport": "1280x900",
+      "url": "/services/website-design",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/04-service-detail.png"
+    },
+    {
+      "page": "05-industries",
+      "viewport": "1280x900",
+      "url": "/industries",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/05-industries.png"
+    },
+    {
+      "page": "06-process",
+      "viewport": "1280x900",
+      "url": "/process",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/06-process.png"
+    },
+    {
+      "page": "07-portfolio",
+      "viewport": "1280x900",
+      "url": "/portfolio",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/07-portfolio.png"
+    },
+    {
+      "page": "08-case-study",
+      "viewport": "1280x900",
+      "url": "/portfolio/arka-architecture",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/08-case-study.png"
+    },
+    {
+      "page": "09-contact",
+      "viewport": "1280x900",
+      "url": "/contact",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/09-contact.png"
+    },
+    {
+      "page": "10-consultation",
+      "viewport": "1280x900",
+      "url": "/consultation",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/10-consultation.png"
+    },
+    {
+      "page": "11-faq",
+      "viewport": "1280x900",
+      "url": "/faq",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/11-faq.png"
+    },
+    {
+      "page": "12-blog",
+      "viewport": "1280x900",
+      "url": "/blog",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/12-blog.png"
+    },
+    {
+      "page": "13-blog-post",
+      "viewport": "1280x900",
+      "url": "/blog/why-admin-panel-matters",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/13-blog-post.png"
+    },
+    {
+      "page": "14-privacy",
+      "viewport": "1280x900",
+      "url": "/privacy",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/14-privacy.png"
+    },
+    {
+      "page": "15-admin-dashboard",
+      "viewport": "1280x900",
+      "url": "/admin",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/15-admin-dashboard.png"
+    },
+    {
+      "page": "16-admin-portfolio-new",
+      "viewport": "1280x900",
+      "url": "/admin/portfolio/new",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/16-admin-portfolio-new.png"
+    },
+    {
+      "page": "17-admin-media",
+      "viewport": "1280x900",
+      "url": "/admin/media",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/17-admin-media.png"
+    },
+    {
+      "page": "18-admin-leads",
+      "viewport": "1280x900",
+      "url": "/admin/leads",
+      "status": 200,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflow": false,
+      "file": "docs/visual-qa/1280x900/18-admin-leads.png"
+    },
+    {
+      "page": "01-home",
+      "viewport": "1440x1000",
+      "url": "/",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/01-home.png"
+    },
+    {
+      "page": "02-about",
+      "viewport": "1440x1000",
+      "url": "/about",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/02-about.png"
+    },
+    {
+      "page": "03-services",
+      "viewport": "1440x1000",
+      "url": "/services",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/03-services.png"
+    },
+    {
+      "page": "04-service-detail",
+      "viewport": "1440x1000",
+      "url": "/services/website-design",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/04-service-detail.png"
+    },
+    {
+      "page": "05-industries",
+      "viewport": "1440x1000",
+      "url": "/industries",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/05-industries.png"
+    },
+    {
+      "page": "06-process",
+      "viewport": "1440x1000",
+      "url": "/process",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/06-process.png"
+    },
+    {
+      "page": "07-portfolio",
+      "viewport": "1440x1000",
+      "url": "/portfolio",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/07-portfolio.png"
+    },
+    {
+      "page": "08-case-study",
+      "viewport": "1440x1000",
+      "url": "/portfolio/arka-architecture",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/08-case-study.png"
+    },
+    {
+      "page": "09-contact",
+      "viewport": "1440x1000",
+      "url": "/contact",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/09-contact.png"
+    },
+    {
+      "page": "10-consultation",
+      "viewport": "1440x1000",
+      "url": "/consultation",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/10-consultation.png"
+    },
+    {
+      "page": "11-faq",
+      "viewport": "1440x1000",
+      "url": "/faq",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/11-faq.png"
+    },
+    {
+      "page": "12-blog",
+      "viewport": "1440x1000",
+      "url": "/blog",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/12-blog.png"
+    },
+    {
+      "page": "13-blog-post",
+      "viewport": "1440x1000",
+      "url": "/blog/why-admin-panel-matters",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/13-blog-post.png"
+    },
+    {
+      "page": "14-privacy",
+      "viewport": "1440x1000",
+      "url": "/privacy",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/14-privacy.png"
+    },
+    {
+      "page": "15-admin-dashboard",
+      "viewport": "1440x1000",
+      "url": "/admin",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/15-admin-dashboard.png"
+    },
+    {
+      "page": "16-admin-portfolio-new",
+      "viewport": "1440x1000",
+      "url": "/admin/portfolio/new",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/16-admin-portfolio-new.png"
+    },
+    {
+      "page": "17-admin-media",
+      "viewport": "1440x1000",
+      "url": "/admin/media",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/17-admin-media.png"
+    },
+    {
+      "page": "18-admin-leads",
+      "viewport": "1440x1000",
+      "url": "/admin/leads",
+      "status": 200,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "file": "docs/visual-qa/1440x1000/18-admin-leads.png"
+    },
+    {
+      "page": "01-home",
+      "viewport": "1920x1080",
+      "url": "/",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/01-home.png"
+    },
+    {
+      "page": "02-about",
+      "viewport": "1920x1080",
+      "url": "/about",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/02-about.png"
+    },
+    {
+      "page": "03-services",
+      "viewport": "1920x1080",
+      "url": "/services",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/03-services.png"
+    },
+    {
+      "page": "04-service-detail",
+      "viewport": "1920x1080",
+      "url": "/services/website-design",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/04-service-detail.png"
+    },
+    {
+      "page": "05-industries",
+      "viewport": "1920x1080",
+      "url": "/industries",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/05-industries.png"
+    },
+    {
+      "page": "06-process",
+      "viewport": "1920x1080",
+      "url": "/process",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/06-process.png"
+    },
+    {
+      "page": "07-portfolio",
+      "viewport": "1920x1080",
+      "url": "/portfolio",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/07-portfolio.png"
+    },
+    {
+      "page": "08-case-study",
+      "viewport": "1920x1080",
+      "url": "/portfolio/arka-architecture",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/08-case-study.png"
+    },
+    {
+      "page": "09-contact",
+      "viewport": "1920x1080",
+      "url": "/contact",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/09-contact.png"
+    },
+    {
+      "page": "10-consultation",
+      "viewport": "1920x1080",
+      "url": "/consultation",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/10-consultation.png"
+    },
+    {
+      "page": "11-faq",
+      "viewport": "1920x1080",
+      "url": "/faq",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/11-faq.png"
+    },
+    {
+      "page": "12-blog",
+      "viewport": "1920x1080",
+      "url": "/blog",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/12-blog.png"
+    },
+    {
+      "page": "13-blog-post",
+      "viewport": "1920x1080",
+      "url": "/blog/why-admin-panel-matters",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/13-blog-post.png"
+    },
+    {
+      "page": "14-privacy",
+      "viewport": "1920x1080",
+      "url": "/privacy",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/14-privacy.png"
+    },
+    {
+      "page": "15-admin-dashboard",
+      "viewport": "1920x1080",
+      "url": "/admin",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/15-admin-dashboard.png"
+    },
+    {
+      "page": "16-admin-portfolio-new",
+      "viewport": "1920x1080",
+      "url": "/admin/portfolio/new",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/16-admin-portfolio-new.png"
+    },
+    {
+      "page": "17-admin-media",
+      "viewport": "1920x1080",
+      "url": "/admin/media",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/17-admin-media.png"
+    },
+    {
+      "page": "18-admin-leads",
+      "viewport": "1920x1080",
+      "url": "/admin/leads",
+      "status": 200,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflow": false,
+      "file": "docs/visual-qa/1920x1080/18-admin-leads.png"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "generatedAt": "2026-12-24T11:08:53.539Z",
+  "base": "http://127.0.0.1:3300",
+  "results": [
+    {
+      "page": "home",
+      "url": "/",
+      "issues": []
+    },
+    {
+      "page": "about",
+      "url": "/about",
+      "issues": []
+    },
+    {
+      "page": "services",
+      "url": "/services",
+      "issues": []
+    },
+    {
+      "page": "service-detail",
+      "url": "/services/website-design",
+      "issues": []
+    },
+    {
+      "page": "industries",
+      "url": "/industries",
+      "issues": []
+    },
+    {
+      "page": "process",
+      "url": "/process",
+      "issues": []
+    },
+    {
+      "page": "portfolio",
+      "url": "/portfolio",
+      "issues": []
+    },
+    {
+      "page": "case-study",
+      "url": "/portfolio/arka-architecture",
+      "issues": []
+    },
+    {
+      "page": "contact",
+      "url": "/contact",
+      "issues": []
+    },
+    {
+      "page": "consultation",
+      "url": "/consultation",
+      "issues": []
+    },
+    {
+      "page": "faq",
+      "url": "/faq",
+      "issues": []
+    },
+    {
+      "page": "blog",
+      "url": "/blog",
+      "issues": []
+    },
+    {
+      "page": "blog-post",
+      "url": "/blog/why-admin-panel-matters",
+      "issues": []
+    },
+    {
+      "page": "privacy",
+      "url": "/privacy",
+      "issues": []
+    },
+    {
+      "page": "terms",
+      "url": "/terms",
+      "issues": []
+    },
+    {
+      "page": "not-found",
+      "url": "/this-page-does-not-exist",
+      "issues": [
+        {
+          "rule": "landmark-header",
+          "detail": "no header"
+        },
+        {
+          "rule": "landmark-footer",
+          "detail": "no footer"
+        },
+        {
+          "rule": "skip-link",
+          "detail": "no skip-to-content link"
+        }
+      ]
+    },
+    {
+      "page": "admin-login",
+      "url": "/admin/login",
+      "issues": [
+        {
+          "rule": "landmark-header",
+          "detail": "no header"
+        },
+        {
+          "rule": "landmark-footer",
+          "detail": "no footer"
+        },
+        {
+          "rule": "skip-link",
+          "detail": "no skip-to-content link"
+        }
+      ]
+    },
+    {
+      "page": "admin-dashboard",
+      "url": "/admin",
+      "issues": []
+    },
+    {
+      "page": "admin-portfolio-new",
+      "url": "/admin/portfolio/new",
+      "issues": []
+    },
+    {
+      "page": "admin-media",
+      "url": "/admin/media",
+      "issues": []
+    },
+    {
+      "page": "admin-leads",
+      "url": "/admin/leads",
+      "issues": []
+    }
+  ]
+}

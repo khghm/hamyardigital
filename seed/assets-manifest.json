@@ -1,0 +1,1470 @@
+{
+  "projects": {
+    "arka-architecture": {
+      "images": [
+        {
+          "file": "arka-architecture/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — آرکا",
+          "alt": "تصویر شاخص وب‌سایت آرکا",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "arka-architecture/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت آرکا",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "arka-architecture/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت آرکا",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2453
+        },
+        {
+          "file": "arka-architecture/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت آرکا",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "arka-architecture/page-1-projects.webp",
+          "role": "page_screenshot",
+          "title": "پروژه‌ها",
+          "caption": "پروژه‌هایی که با دقت ساخته شدند.",
+          "alt": "صفحه پروژه‌ها وب‌سایت آرکا",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1149
+        },
+        {
+          "file": "arka-architecture/page-2-services.webp",
+          "role": "page_screenshot",
+          "title": "خدمات",
+          "caption": "همراهی کامل، از اولین طرح تا تحویل کلید.",
+          "alt": "صفحه خدمات وب‌سایت آرکا",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1417
+        },
+        {
+          "file": "arka-architecture/page-3-about.webp",
+          "role": "page_screenshot",
+          "title": "استودیو",
+          "caption": "تیم کوچک، وسواس بزرگ.",
+          "alt": "صفحه استودیو وب‌سایت آرکا",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1337
+        },
+        {
+          "file": "arka-architecture/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در آرکا",
+          "width": 1440,
+          "height": 621
+        },
+        {
+          "file": "arka-architecture/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در آرکا",
+          "width": 1440,
+          "height": 267
+        }
+      ]
+    },
+    "zarrin-neshan-jewelry": {
+      "images": [
+        {
+          "file": "zarrin-neshan-jewelry/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — زرین‌نشان",
+          "alt": "تصویر شاخص وب‌سایت زرین‌نشان",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "zarrin-neshan-jewelry/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت زرین‌نشان",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "zarrin-neshan-jewelry/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت زرین‌نشان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2949
+        },
+        {
+          "file": "zarrin-neshan-jewelry/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت زرین‌نشان",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "zarrin-neshan-jewelry/page-1-collections.webp",
+          "role": "page_screenshot",
+          "title": "مجموعه‌ها",
+          "caption": "مجموعه‌های فصل جدید",
+          "alt": "صفحه مجموعه‌ها وب‌سایت زرین‌نشان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1149
+        },
+        {
+          "file": "zarrin-neshan-jewelry/page-2-atelier.webp",
+          "role": "page_screenshot",
+          "title": "کارگاه",
+          "caption": "از شمش تا درخشش.",
+          "alt": "صفحه کارگاه وب‌سایت زرین‌نشان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1356
+        },
+        {
+          "file": "zarrin-neshan-jewelry/page-3-contact.webp",
+          "role": "page_screenshot",
+          "title": "تماس",
+          "caption": "به کارگاه ما بیایید.",
+          "alt": "صفحه تماس وب‌سایت زرین‌نشان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1214
+        },
+        {
+          "file": "zarrin-neshan-jewelry/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در زرین‌نشان",
+          "width": 1440,
+          "height": 964
+        },
+        {
+          "file": "zarrin-neshan-jewelry/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در زرین‌نشان",
+          "width": 1440,
+          "height": 420
+        }
+      ]
+    },
+    "pishro-steel": {
+      "images": [
+        {
+          "file": "pishro-steel/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — فولاد پیشرو",
+          "alt": "تصویر شاخص وب‌سایت فولاد پیشرو",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "pishro-steel/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت فولاد پیشرو",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "pishro-steel/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت فولاد پیشرو",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2524
+        },
+        {
+          "file": "pishro-steel/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت فولاد پیشرو",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "pishro-steel/page-1-products.webp",
+          "role": "page_screenshot",
+          "title": "محصولات",
+          "caption": "ورق، پروفیل و مقاطع فولادی",
+          "alt": "صفحه محصولات وب‌سایت فولاد پیشرو",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1440
+        },
+        {
+          "file": "pishro-steel/page-2-capabilities.webp",
+          "role": "page_screenshot",
+          "title": "توان تولید",
+          "caption": "ظرفیتی که پاسخ پروژه‌های بزرگ است.",
+          "alt": "صفحه توان تولید وب‌سایت فولاد پیشرو",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1149
+        },
+        {
+          "file": "pishro-steel/page-3-contact.webp",
+          "role": "page_screenshot",
+          "title": "تماس",
+          "caption": "درخواست قیمت و موجودی",
+          "alt": "صفحه تماس وب‌سایت فولاد پیشرو",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1214
+        },
+        {
+          "file": "pishro-steel/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در فولاد پیشرو",
+          "width": 1440,
+          "height": 712
+        },
+        {
+          "file": "pishro-steel/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در فولاد پیشرو",
+          "width": 1440,
+          "height": 267
+        }
+      ]
+    },
+    "mehr-health-clinic": {
+      "images": [
+        {
+          "file": "mehr-health-clinic/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — کلینیک مهر",
+          "alt": "تصویر شاخص وب‌سایت کلینیک مهر",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "mehr-health-clinic/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت کلینیک مهر",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "mehr-health-clinic/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت کلینیک مهر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2429
+        },
+        {
+          "file": "mehr-health-clinic/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت کلینیک مهر",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "mehr-health-clinic/page-1-specialties.webp",
+          "role": "page_screenshot",
+          "title": "تخصص‌ها",
+          "caption": "مراقبتی که کامل است.",
+          "alt": "صفحه تخصص‌ها وب‌سایت کلینیک مهر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1356
+        },
+        {
+          "file": "mehr-health-clinic/page-2-doctors.webp",
+          "role": "page_screenshot",
+          "title": "پزشکان",
+          "caption": "پزشکانی که وقت می‌گذارند.",
+          "alt": "صفحه پزشکان وب‌سایت کلینیک مهر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1149
+        },
+        {
+          "file": "mehr-health-clinic/page-3-contact.webp",
+          "role": "page_screenshot",
+          "title": "تماس",
+          "caption": "نوبت خود را رزرو کنید.",
+          "alt": "صفحه تماس وب‌سایت کلینیک مهر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1214
+        },
+        {
+          "file": "mehr-health-clinic/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در کلینیک مهر",
+          "width": 1440,
+          "height": 621
+        },
+        {
+          "file": "mehr-health-clinic/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در کلینیک مهر",
+          "width": 1440,
+          "height": 243
+        }
+      ]
+    },
+    "kashaneh-hotel": {
+      "images": [
+        {
+          "file": "kashaneh-hotel/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — کاشانه",
+          "alt": "تصویر شاخص وب‌سایت کاشانه",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "kashaneh-hotel/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت کاشانه",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "kashaneh-hotel/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت کاشانه",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2981
+        },
+        {
+          "file": "kashaneh-hotel/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت کاشانه",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "kashaneh-hotel/page-1-rooms.webp",
+          "role": "page_screenshot",
+          "title": "اتاق‌ها",
+          "caption": "اتاق‌هایی با پنجره‌ای رو به آرامش.",
+          "alt": "صفحه اتاق‌ها وب‌سایت کاشانه",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1149
+        },
+        {
+          "file": "kashaneh-hotel/page-2-experiences.webp",
+          "role": "page_screenshot",
+          "title": "تجربه‌ها",
+          "caption": "لحظه‌هایی که به سفر اضافه می‌شوند.",
+          "alt": "صفحه تجربه‌ها وب‌سایت کاشانه",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1356
+        },
+        {
+          "file": "kashaneh-hotel/page-3-contact.webp",
+          "role": "page_screenshot",
+          "title": "تماس",
+          "caption": "رزرو مستقیم با میزبان.",
+          "alt": "صفحه تماس وب‌سایت کاشانه",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1214
+        },
+        {
+          "file": "kashaneh-hotel/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در کاشانه",
+          "width": 1440,
+          "height": 996
+        },
+        {
+          "file": "kashaneh-hotel/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در کاشانه",
+          "width": 1440,
+          "height": 420
+        }
+      ]
+    },
+    "aseman-real-estate": {
+      "images": [
+        {
+          "file": "aseman-real-estate/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — آسمان",
+          "alt": "تصویر شاخص وب‌سایت آسمان",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "aseman-real-estate/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت آسمان",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "aseman-real-estate/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت آسمان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2524
+        },
+        {
+          "file": "aseman-real-estate/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت آسمان",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "aseman-real-estate/page-1-search.webp",
+          "role": "page_screenshot",
+          "title": "جست‌وجوی ملک",
+          "caption": "ملک مورد نظرتان را پیدا کنید.",
+          "alt": "صفحه جست‌وجوی ملک وب‌سایت آسمان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1149
+        },
+        {
+          "file": "aseman-real-estate/page-2-services.webp",
+          "role": "page_screenshot",
+          "title": "خدمات",
+          "caption": "از جست‌وجو تا کلید.",
+          "alt": "صفحه خدمات وب‌سایت آسمان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1440
+        },
+        {
+          "file": "aseman-real-estate/page-3-consultants.webp",
+          "role": "page_screenshot",
+          "title": "مشاوران",
+          "caption": "مشاورانی که منطقه را می‌شناسند.",
+          "alt": "صفحه مشاوران وب‌سایت آسمان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1337
+        },
+        {
+          "file": "aseman-real-estate/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در آسمان",
+          "width": 1440,
+          "height": 712
+        },
+        {
+          "file": "aseman-real-estate/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در آسمان",
+          "width": 1440,
+          "height": 267
+        }
+      ]
+    },
+    "nova-fashion": {
+      "images": [
+        {
+          "file": "nova-fashion/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — نوآ",
+          "alt": "تصویر شاخص وب‌سایت نوآ",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "nova-fashion/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت نوآ",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "nova-fashion/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت نوآ",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2429
+        },
+        {
+          "file": "nova-fashion/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت نوآ",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "nova-fashion/page-1-shop.webp",
+          "role": "page_screenshot",
+          "title": "فروشگاه",
+          "caption": "قطعه‌های این فصل",
+          "alt": "صفحه فروشگاه وب‌سایت نوآ",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1149
+        },
+        {
+          "file": "nova-fashion/page-2-about.webp",
+          "role": "page_screenshot",
+          "title": "درباره نوآ",
+          "caption": "مد آرام، تولید مسئولانه.",
+          "alt": "صفحه درباره نوآ وب‌سایت نوآ",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1337
+        },
+        {
+          "file": "nova-fashion/page-3-contact.webp",
+          "role": "page_screenshot",
+          "title": "تماس",
+          "caption": "با ما در ارتباط باشید.",
+          "alt": "صفحه تماس وب‌سایت نوآ",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1214
+        },
+        {
+          "file": "nova-fashion/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در نوآ",
+          "width": 1440,
+          "height": 621
+        },
+        {
+          "file": "nova-fashion/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در نوآ",
+          "width": 1440,
+          "height": 243
+        }
+      ]
+    },
+    "bagh-restaurant": {
+      "images": [
+        {
+          "file": "bagh-restaurant/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — باغ ایرانی",
+          "alt": "تصویر شاخص وب‌سایت باغ ایرانی",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "bagh-restaurant/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت باغ ایرانی",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "bagh-restaurant/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت باغ ایرانی",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2932
+        },
+        {
+          "file": "bagh-restaurant/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت باغ ایرانی",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "bagh-restaurant/page-1-menu.webp",
+          "role": "page_screenshot",
+          "title": "منو",
+          "caption": "آنچه این روزها می‌پزیم.",
+          "alt": "صفحه منو وب‌سایت باغ ایرانی",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1356
+        },
+        {
+          "file": "bagh-restaurant/page-2-reserve.webp",
+          "role": "page_screenshot",
+          "title": "رزرو",
+          "caption": "میز خود را در باغ انتخاب کنید.",
+          "alt": "صفحه رزرو وب‌سایت باغ ایرانی",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1214
+        },
+        {
+          "file": "bagh-restaurant/page-3-garden.webp",
+          "role": "page_screenshot",
+          "title": "فضای رستوران",
+          "caption": "فضایی که آدم را نگه می‌دارد.",
+          "alt": "صفحه فضای رستوران وب‌سایت باغ ایرانی",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1337
+        },
+        {
+          "file": "bagh-restaurant/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در باغ ایرانی",
+          "width": 1440,
+          "height": 996
+        },
+        {
+          "file": "bagh-restaurant/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در باغ ایرانی",
+          "width": 1440,
+          "height": 420
+        }
+      ]
+    },
+    "roshd-academy": {
+      "images": [
+        {
+          "file": "roshd-academy/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — آکادمی رشد",
+          "alt": "تصویر شاخص وب‌سایت آکادمی رشد",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "roshd-academy/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت آکادمی رشد",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "roshd-academy/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت آکادمی رشد",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2566
+        },
+        {
+          "file": "roshd-academy/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت آکادمی رشد",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "roshd-academy/page-1-courses.webp",
+          "role": "page_screenshot",
+          "title": "دوره‌ها",
+          "caption": "دوره‌هایی برای مهارت‌های واقعی.",
+          "alt": "صفحه دوره‌ها وب‌سایت آکادمی رشد",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1192
+        },
+        {
+          "file": "roshd-academy/page-2-tracks.webp",
+          "role": "page_screenshot",
+          "title": "مسیرها",
+          "caption": "از نقطه صفر تا آمادگی شغلی.",
+          "alt": "صفحه مسیرها وب‌سایت آکادمی رشد",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1483
+        },
+        {
+          "file": "roshd-academy/page-3-contact.webp",
+          "role": "page_screenshot",
+          "title": "مشاوره",
+          "caption": "با مشاور آموزشی صحبت کنید.",
+          "alt": "صفحه مشاوره وب‌سایت آکادمی رشد",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1256
+        },
+        {
+          "file": "roshd-academy/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در آکادمی رشد",
+          "width": 1440,
+          "height": 712
+        },
+        {
+          "file": "roshd-academy/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در آکادمی رشد",
+          "width": 1440,
+          "height": 267
+        }
+      ]
+    },
+    "sarmayegostar-finance": {
+      "images": [
+        {
+          "file": "sarmayegostar-finance/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — سرمایه‌گستر",
+          "alt": "تصویر شاخص وب‌سایت سرمایه‌گستر",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "sarmayegostar-finance/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت سرمایه‌گستر",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "sarmayegostar-finance/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت سرمایه‌گستر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2379
+        },
+        {
+          "file": "sarmayegostar-finance/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت سرمایه‌گستر",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "sarmayegostar-finance/page-1-services.webp",
+          "role": "page_screenshot",
+          "title": "خدمات",
+          "caption": "برنامه‌ای برای هر افق مالی.",
+          "alt": "صفحه خدمات وب‌سایت سرمایه‌گستر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1356
+        },
+        {
+          "file": "sarmayegostar-finance/page-2-insights.webp",
+          "role": "page_screenshot",
+          "title": "تحلیل بازار",
+          "caption": "تحلیل‌هایی که قابل استنادند.",
+          "alt": "صفحه تحلیل بازار وب‌سایت سرمایه‌گستر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1149
+        },
+        {
+          "file": "sarmayegostar-finance/page-3-contact.webp",
+          "role": "page_screenshot",
+          "title": "تماس",
+          "caption": "درخواست جلسه مشاوره.",
+          "alt": "صفحه تماس وب‌سایت سرمایه‌گستر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1214
+        },
+        {
+          "file": "sarmayegostar-finance/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در سرمایه‌گستر",
+          "width": 1440,
+          "height": 621
+        },
+        {
+          "file": "sarmayegostar-finance/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در سرمایه‌گستر",
+          "width": 1440,
+          "height": 243
+        }
+      ]
+    },
+    "abrak-tech": {
+      "images": [
+        {
+          "file": "abrak-tech/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — ابرک",
+          "alt": "تصویر شاخص وب‌سایت ابرک",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "abrak-tech/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت ابرک",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "abrak-tech/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت ابرک",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2524
+        },
+        {
+          "file": "abrak-tech/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت ابرک",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "abrak-tech/page-1-pricing.webp",
+          "role": "page_screenshot",
+          "title": "قیمت‌گذاری",
+          "caption": "قیمت شفاف، بدون هزینه پنهان.",
+          "alt": "صفحه قیمت‌گذاری وب‌سایت ابرک",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1149
+        },
+        {
+          "file": "abrak-tech/page-2-docs.webp",
+          "role": "page_screenshot",
+          "title": "مستندات",
+          "caption": "شروع کار در پنج دقیقه.",
+          "alt": "صفحه مستندات وب‌سایت ابرک",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1440
+        },
+        {
+          "file": "abrak-tech/page-3-contact.webp",
+          "role": "page_screenshot",
+          "title": "تماس",
+          "caption": "با مهندسان ابرک صحبت کنید.",
+          "alt": "صفحه تماس وب‌سایت ابرک",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1214
+        },
+        {
+          "file": "abrak-tech/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در ابرک",
+          "width": 1440,
+          "height": 712
+        },
+        {
+          "file": "abrak-tech/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در ابرک",
+          "width": 1440,
+          "height": 267
+        }
+      ]
+    },
+    "sabzavar-naturals": {
+      "images": [
+        {
+          "file": "sabzavar-naturals/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص پروژه",
+          "caption": "ترکیب اختصاصی دسکتاپ و موبایل — سبزآور",
+          "alt": "تصویر شاخص وب‌سایت سبزآور",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "sabzavar-naturals/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان نسخه دسکتاپ و موبایل",
+          "alt": "ترکیب واکنش‌گرای وب‌سایت سبزآور",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "sabzavar-naturals/desktop.webp",
+          "role": "desktop_preview",
+          "title": "صفحه اصلی — نمای دسکتاپ",
+          "caption": "اسکرین‌شات کامل صفحه اصلی در عرض ۱۴۴۰ پیکسل",
+          "alt": "نمای دسکتاپ وب‌سایت سبزآور",
+          "device": "desktop",
+          "width": 1440,
+          "height": 2379
+        },
+        {
+          "file": "sabzavar-naturals/mobile.webp",
+          "role": "mobile_preview",
+          "title": "صفحه اصلی — نمای موبایل",
+          "caption": "اسکرین‌شات صفحه اصلی در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل وب‌سایت سبزآور",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "sabzavar-naturals/page-1-shop.webp",
+          "role": "page_screenshot",
+          "title": "فروشگاه",
+          "caption": "از مزرعه تا بسته‌بندی.",
+          "alt": "صفحه فروشگاه وب‌سایت سبزآور",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1149
+        },
+        {
+          "file": "sabzavar-naturals/page-2-farms.webp",
+          "role": "page_screenshot",
+          "title": "مزرعه‌ها",
+          "caption": "کشاورزانی که می‌شناسیم.",
+          "alt": "صفحه مزرعه‌ها وب‌سایت سبزآور",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1337
+        },
+        {
+          "file": "sabzavar-naturals/page-3-contact.webp",
+          "role": "page_screenshot",
+          "title": "تماس",
+          "caption": "سؤالی دارید؟",
+          "alt": "صفحه تماس وب‌سایت سبزآور",
+          "device": "desktop",
+          "width": 1440,
+          "height": 1214
+        },
+        {
+          "file": "sabzavar-naturals/detail-hero.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش Hero",
+          "caption": "تایپوگرافی، دکمه‌ها و ترکیب‌بندی بخش نخست",
+          "alt": "جزئیات بخش Hero در سبزآور",
+          "width": 1440,
+          "height": 621
+        },
+        {
+          "file": "sabzavar-naturals/detail-section.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — بخش محصولات",
+          "caption": "کارت‌ها، فاصله‌گذاری و ریتم بصری",
+          "alt": "جزئیات بخش محصولات در سبزآور",
+          "width": 1440,
+          "height": 243
+        }
+      ]
+    },
+    "catalog-zarrin-neshan": {
+      "images": [
+        {
+          "file": "catalog-zarrin-neshan/page-1.webp",
+          "role": "catalog_cover",
+          "title": "جلد کاتالوگ",
+          "caption": "زرین‌نشان",
+          "alt": "جلد کاتالوگ دیجیتال مجموعه زرین‌نشان",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "file": "catalog-zarrin-neshan/composition.webp",
+          "role": "responsive_composition",
+          "title": "نمایش کاتالوگ روی دستگاه‌ها",
+          "caption": "جلد و صفحات داخلی کاتالوگ",
+          "alt": "ترکیب نمایشی کاتالوگ دیجیتال مجموعه زرین‌نشان",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "catalog-zarrin-neshan/page-2.webp",
+          "role": "catalog_page",
+          "title": "صفحه 2 — مجموعه‌ها",
+          "caption": "سه مجموعه، یک زبان",
+          "alt": "صفحه مجموعه‌ها از کاتالوگ دیجیتال مجموعه زرین‌نشان",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "file": "catalog-zarrin-neshan/page-3.webp",
+          "role": "catalog_page",
+          "title": "صفحه 3 — کارگاه",
+          "caption": "از شمش تا درخشش",
+          "alt": "صفحه کارگاه از کاتالوگ دیجیتال مجموعه زرین‌نشان",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "file": "catalog-zarrin-neshan/page-4.webp",
+          "role": "catalog_page",
+          "title": "صفحه 4 — تماس",
+          "caption": "به کارگاه بیایید",
+          "alt": "صفحه تماس از کاتالوگ دیجیتال مجموعه زرین‌نشان",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "file": "catalog-zarrin-neshan/detail-list.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — فهرست صفحات",
+          "caption": "تایپوگرافی و ریتم فهرست",
+          "alt": "جزئیات فهرست کاتالوگ دیجیتال مجموعه زرین‌نشان",
+          "width": 1016,
+          "height": 224
+        }
+      ]
+    },
+    "catalog-pishro-steel": {
+      "images": [
+        {
+          "file": "catalog-pishro-steel/page-1.webp",
+          "role": "catalog_cover",
+          "title": "جلد کاتالوگ",
+          "caption": "فولاد پیشرو",
+          "alt": "جلد کاتالوگ دیجیتال محصولات فولاد پیشرو",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "file": "catalog-pishro-steel/composition.webp",
+          "role": "responsive_composition",
+          "title": "نمایش کاتالوگ روی دستگاه‌ها",
+          "caption": "جلد و صفحات داخلی کاتالوگ",
+          "alt": "ترکیب نمایشی کاتالوگ دیجیتال محصولات فولاد پیشرو",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "catalog-pishro-steel/page-2.webp",
+          "role": "catalog_page",
+          "title": "صفحه 2 — سبد محصولات",
+          "caption": "محصولات صنعتی",
+          "alt": "صفحه سبد محصولات از کاتالوگ دیجیتال محصولات فولاد پیشرو",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "file": "catalog-pishro-steel/page-3.webp",
+          "role": "catalog_page",
+          "title": "صفحه 3 — مشخصات فنی",
+          "caption": "استانداردهای تولید",
+          "alt": "صفحه مشخصات فنی از کاتالوگ دیجیتال محصولات فولاد پیشرو",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "file": "catalog-pishro-steel/page-4.webp",
+          "role": "catalog_page",
+          "title": "صفحه 4 — تماس",
+          "caption": "استعلام قیمت",
+          "alt": "صفحه تماس از کاتالوگ دیجیتال محصولات فولاد پیشرو",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "file": "catalog-pishro-steel/detail-list.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — فهرست صفحات",
+          "caption": "تایپوگرافی و ریتم فهرست",
+          "alt": "جزئیات فهرست کاتالوگ دیجیتال محصولات فولاد پیشرو",
+          "width": 1016,
+          "height": 304
+        }
+      ]
+    },
+    "card-sara-mohammadi": {
+      "images": [
+        {
+          "file": "card-sara-mohammadi/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص کارت",
+          "caption": "کارت دیجیتال در قاب موبایل همراه با QR",
+          "alt": "تصویر شاخص کارت ویزیت دیجیتال دکتر سارا محمدی",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "card-sara-mohammadi/mobile.webp",
+          "role": "mobile_preview",
+          "title": "نمای کارت روی گوشی",
+          "caption": "صفحه اول کارت در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل کارت دکتر سارا محمدی",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "card-sara-mohammadi/section-contact.webp",
+          "role": "page_screenshot",
+          "title": "بخش اطلاعات تماس",
+          "caption": "تلفن، ایمیل، وب‌سایت و نشانی با دکمه‌های لمس",
+          "alt": "بخش اطلاعات تماس کارت دکتر سارا محمدی",
+          "device": "mobile",
+          "width": 358,
+          "height": 275
+        },
+        {
+          "file": "card-sara-mohammadi/section-social.webp",
+          "role": "page_screenshot",
+          "title": "بخش شبکه‌های اجتماعی",
+          "caption": "لینک‌های اینستاگرام، لینکدین و تلگرام",
+          "alt": "بخش شبکه‌های اجتماعی کارت دکتر سارا محمدی",
+          "device": "mobile",
+          "width": 358,
+          "height": 171
+        },
+        {
+          "file": "card-sara-mohammadi/qr.webp",
+          "role": "qr_preview",
+          "title": "QR Code اختصاصی",
+          "caption": "اسکن برای باز کردن کارت و ذخیره مخاطب",
+          "alt": "کد QR کارت دکتر سارا محمدی",
+          "width": 326,
+          "height": 93
+        },
+        {
+          "file": "card-sara-mohammadi/full.webp",
+          "role": "product_gallery",
+          "title": "نمای کامل کارت",
+          "caption": "کل صفحه کارت از بالا تا پایین",
+          "alt": "نمای کامل کارت دکتر سارا محمدی",
+          "device": "mobile",
+          "width": 390,
+          "height": 1105
+        }
+      ]
+    },
+    "card-arka-studio": {
+      "images": [
+        {
+          "file": "card-arka-studio/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص کارت",
+          "caption": "کارت دیجیتال در قاب موبایل همراه با QR",
+          "alt": "تصویر شاخص کارت ویزیت دیجیتال آرش کریمی",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "card-arka-studio/mobile.webp",
+          "role": "mobile_preview",
+          "title": "نمای کارت روی گوشی",
+          "caption": "صفحه اول کارت در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل کارت آرش کریمی",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "card-arka-studio/section-contact.webp",
+          "role": "page_screenshot",
+          "title": "بخش اطلاعات تماس",
+          "caption": "تلفن، ایمیل، وب‌سایت و نشانی با دکمه‌های لمس",
+          "alt": "بخش اطلاعات تماس کارت آرش کریمی",
+          "device": "mobile",
+          "width": 358,
+          "height": 275
+        },
+        {
+          "file": "card-arka-studio/section-social.webp",
+          "role": "page_screenshot",
+          "title": "بخش شبکه‌های اجتماعی",
+          "caption": "لینک‌های اینستاگرام، لینکدین و تلگرام",
+          "alt": "بخش شبکه‌های اجتماعی کارت آرش کریمی",
+          "device": "mobile",
+          "width": 358,
+          "height": 112
+        },
+        {
+          "file": "card-arka-studio/qr.webp",
+          "role": "qr_preview",
+          "title": "QR Code اختصاصی",
+          "caption": "اسکن برای باز کردن کارت و ذخیره مخاطب",
+          "alt": "کد QR کارت آرش کریمی",
+          "width": 326,
+          "height": 93
+        },
+        {
+          "file": "card-arka-studio/full.webp",
+          "role": "product_gallery",
+          "title": "نمای کامل کارت",
+          "caption": "کل صفحه کارت از بالا تا پایین",
+          "alt": "نمای کامل کارت آرش کریمی",
+          "device": "mobile",
+          "width": 390,
+          "height": 1046
+        }
+      ]
+    },
+    "dashboard-zarrin-sales": {
+      "images": [
+        {
+          "file": "dashboard-zarrin-sales/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص سامانه",
+          "caption": "داشبورد دسکتاپ و نسخه موبایل",
+          "alt": "تصویر شاخص داشبورد مدیریت فروش زرین‌نشان",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "dashboard-zarrin-sales/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان داشبورد و موبایل",
+          "alt": "ترکیب واکنش‌گرای داشبورد مدیریت فروش زرین‌نشان",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "dashboard-zarrin-sales/main.webp",
+          "role": "desktop_preview",
+          "title": "داشبورد اصلی",
+          "caption": "شاخص‌ها، نمودار روند و جدول آخرین موارد",
+          "alt": "نمای داشبورد اصلی داشبورد مدیریت فروش زرین‌نشان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "file": "dashboard-zarrin-sales/page-orders.webp",
+          "role": "page_screenshot",
+          "title": "مدیریت سفارش‌ها",
+          "caption": "صفحه سفارش‌ها",
+          "alt": "صفحه سفارش‌ها در داشبورد مدیریت فروش زرین‌نشان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "file": "dashboard-zarrin-sales/page-products.webp",
+          "role": "page_screenshot",
+          "title": "موجودی و محصولات",
+          "caption": "صفحه محصولات",
+          "alt": "صفحه محصولات در داشبورد مدیریت فروش زرین‌نشان",
+          "device": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "file": "dashboard-zarrin-sales/mobile.webp",
+          "role": "mobile_preview",
+          "title": "نمای موبایل",
+          "caption": "داشبورد در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل داشبورد مدیریت فروش زرین‌نشان",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "dashboard-zarrin-sales/detail-kpis.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — کارت‌های شاخص",
+          "caption": "کارت‌های KPI و ریتم اطلاعات",
+          "alt": "جزئیات شاخص‌ها در داشبورد مدیریت فروش زرین‌نشان",
+          "width": 1152,
+          "height": 117
+        }
+      ]
+    },
+    "crm-mehr-clinic": {
+      "images": [
+        {
+          "file": "crm-mehr-clinic/cover.webp",
+          "role": "cover",
+          "title": "تصویر شاخص سامانه",
+          "caption": "داشبورد دسکتاپ و نسخه موبایل",
+          "alt": "تصویر شاخص سامانه CRM کلینیک مهر",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "crm-mehr-clinic/composition.webp",
+          "role": "responsive_composition",
+          "title": "ترکیب واکنش‌گرا",
+          "caption": "نمایش هم‌زمان داشبورد و موبایل",
+          "alt": "ترکیب واکنش‌گرای سامانه CRM کلینیک مهر",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "file": "crm-mehr-clinic/main.webp",
+          "role": "desktop_preview",
+          "title": "داشبورد اصلی",
+          "caption": "شاخص‌ها، نمودار روند و جدول آخرین موارد",
+          "alt": "نمای داشبورد اصلی سامانه CRM کلینیک مهر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "file": "crm-mehr-clinic/page-appointments.webp",
+          "role": "page_screenshot",
+          "title": "تقویم نوبت‌ها",
+          "caption": "صفحه نوبت‌ها",
+          "alt": "صفحه نوبت‌ها در سامانه CRM کلینیک مهر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "file": "crm-mehr-clinic/page-patients.webp",
+          "role": "page_screenshot",
+          "title": "پرونده بیماران",
+          "caption": "صفحه بیماران",
+          "alt": "صفحه بیماران در سامانه CRM کلینیک مهر",
+          "device": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "file": "crm-mehr-clinic/mobile.webp",
+          "role": "mobile_preview",
+          "title": "نمای موبایل",
+          "caption": "داشبورد در عرض ۳۹۰ پیکسل",
+          "alt": "نمای موبایل سامانه CRM کلینیک مهر",
+          "device": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "crm-mehr-clinic/detail-kpis.webp",
+          "role": "ui_detail",
+          "title": "جزئیات — کارت‌های شاخص",
+          "caption": "کارت‌های KPI و ریتم اطلاعات",
+          "alt": "جزئیات شاخص‌ها در سامانه CRM کلینیک مهر",
+          "width": 1152,
+          "height": 117
+        }
+      ]
+    }
+  },
+  "pdfs": {
+    "catalog-zarrin-neshan": "catalog-zarrin-neshan/catalog.pdf",
+    "catalog-pishro-steel": "catalog-pishro-steel/catalog.pdf"
+  }
+}

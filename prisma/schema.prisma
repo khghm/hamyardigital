@@ -1,0 +1,283 @@
+// HAMYAR DIGITAL ATELIER — data model
+// Provider: SQLite for a zero-dependency local demo. All fields are portable
+// to PostgreSQL (String JSON columns map to Json, no provider-specific types).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                 String        @id @default(cuid())
+  username           String        @unique
+  name               String
+  email              String?
+  passwordHash       String
+  role               String        @default("EDITOR") // ADMIN | EDITOR | VIEWER
+  active             Boolean       @default(true)
+  isDemo             Boolean       @default(false)
+  mustChangePassword Boolean       @default(false)
+  lastLoginAt        DateTime?
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @updatedAt
+  sessions           Session[]
+  media              MediaAsset[]
+  leads              Lead[]        @relation("LeadOwner")
+  notes              LeadNote[]
+  logs               ActivityLog[]
+  posts              Post[]
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  tokenHash String   @unique
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  ip        String?
+  userAgent String?
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model MediaAsset {
+  id              String         @id @default(cuid())
+  originalName    String
+  storedName      String
+  mimeType        String
+  size            Int
+  width           Int?
+  height          Int?
+  hash            String
+  storageProvider String         @default("local")
+  storageKey      String         @unique
+  visibility      String         @default("public") // public | private
+  alt             String?
+  title           String?
+  uploadedById    String?
+  uploadedBy      User?          @relation(fields: [uploadedById], references: [id], onDelete: SetNull)
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+  productImages   ProductImage[]
+  services        Service[]
+  posts           Post[]
+  industries      Industry[]
+
+  @@index([hash])
+  @@index([createdAt])
+}
+
+model Industry {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  name        String
+  description String
+  intro       String?
+  challenges  String    @default("[]") // JSON string[]
+  solutions   String    @default("[]") // JSON string[]
+  imageId     String?
+  image       MediaAsset? @relation(fields: [imageId], references: [id], onDelete: SetNull)
+  sortOrder   Int       @default(0)
+  published   Boolean   @default(true)
+  featured    Boolean   @default(false)
+  products    Product[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model Product {
+  id              String         @id @default(cuid())
+  slug            String         @unique
+  title           String
+  type            String         // website | ecommerce | web_application | dashboard | digital_catalog | digital_business_card | telegram_bot | automation | ai_solution | other
+  origin          String         @default("concept") // client | concept | internal_demo
+  status          String         @default("draft") // draft | published | archived
+  industryId      String?
+  industry        Industry?      @relation(fields: [industryId], references: [id], onDelete: SetNull)
+  summary         String
+  description     String         @default("")
+  siteUrl         String?
+  clientName      String?
+  year            Int?
+  featured        Boolean        @default(false)
+  sortOrder       Int            @default(0)
+  accent          String?
+  content         String         @default("{}") // JSON: type-specific fields (brief, challenge, strategy, ...)
+  seoTitle        String?
+  seoDescription  String?
+  publishedAt     DateTime?
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+  images          ProductImage[]
+
+  @@index([status, type])
+  @@index([industryId])
+  @@index([featured, sortOrder])
+}
+
+model ProductImage {
+  id        String     @id @default(cuid())
+  productId String
+  product   Product    @relation(fields: [productId], references: [id], onDelete: Cascade)
+  mediaId   String
+  media     MediaAsset @relation(fields: [mediaId], references: [id], onDelete: Restrict)
+  role      String     // cover | responsive_composition | desktop_preview | mobile_preview | page_screenshot | ui_detail | catalog_cover | catalog_page | business_card_preview | qr_preview | product_gallery | attachment
+  title     String?
+  caption   String?
+  alt       String?
+  device    String?    // desktop | mobile | none
+  sortOrder Int        @default(0)
+  createdAt DateTime   @default(now())
+
+  @@index([productId, sortOrder])
+  @@index([mediaId])
+}
+
+model Service {
+  id             String      @id @default(cuid())
+  slug           String      @unique
+  title          String
+  tagline        String
+  summary        String
+  problem        String      @default("")
+  solution       String      @default("")
+  features       String      @default("[]") // JSON string[]
+  deliverables   String      @default("[]") // JSON string[]
+  process        String      @default("[]") // JSON {title, description}[]
+  icon           String?
+  coverId        String?
+  cover          MediaAsset? @relation(fields: [coverId], references: [id], onDelete: SetNull)
+  category       String?
+  sortOrder      Int         @default(0)
+  published      Boolean     @default(true)
+  featured       Boolean     @default(false)
+  seoTitle       String?
+  seoDescription String?
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
+}
+
+model Page {
+  id             String   @id @default(cuid())
+  slug           String   @unique
+  title          String
+  excerpt        String?
+  blocks         String   @default("[]") // JSON block[]
+  status         String   @default("published") // draft | published
+  seoTitle       String?
+  seoDescription String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model Post {
+  id             String      @id @default(cuid())
+  slug           String      @unique
+  title          String
+  excerpt        String
+  content        String
+  category       String      @default("مقالات")
+  tags           String      @default("[]") // JSON string[]
+  authorId       String?
+  author         User?       @relation(fields: [authorId], references: [id], onDelete: SetNull)
+  authorName     String      @default("تیم همیار")
+  coverId        String?
+  cover          MediaAsset? @relation(fields: [coverId], references: [id], onDelete: SetNull)
+  status         String      @default("draft") // draft | published
+  publishedAt    DateTime?
+  readingMinutes Int         @default(4)
+  seoTitle       String?
+  seoDescription String?
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
+
+  @@index([status, publishedAt])
+}
+
+model Faq {
+  id        String   @id @default(cuid())
+  question  String
+  answer    String
+  category  String   @default("عمومی")
+  sortOrder Int      @default(0)
+  published Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Lead {
+  id             String     @id @default(cuid())
+  name           String
+  company        String?
+  email          String?
+  phone          String?
+  subject        String?
+  message        String
+  source         String     @default("contact") // contact | consultation | project
+  status         String     @default("new") // new | contacted | reviewing | qualified | proposal_sent | converted | lost | archived
+  priority       String     @default("normal") // low | normal | high
+  budget         String?
+  serviceInterest String?
+  ownerId        String?
+  owner          User?      @relation("LeadOwner", fields: [ownerId], references: [id], onDelete: SetNull)
+  nextFollowUpAt DateTime?
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+  notes          LeadNote[]
+
+  @@index([status])
+  @@index([createdAt])
+}
+
+model LeadNote {
+  id        String   @id @default(cuid())
+  leadId    String
+  lead      Lead     @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  type      String   @default("note") // note | call | status | followup
+  content   String
+  outcome   String?
+  createdAt DateTime @default(now())
+
+  @@index([leadId])
+}
+
+model Customer {
+  id        String   @id @default(cuid())
+  name      String
+  company   String?
+  email     String?
+  phone     String?
+  industry  String?
+  status    String   @default("active") // active | inactive
+  notes     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ActivityLog {
+  id         String   @id @default(cuid())
+  userId     String?
+  user       User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  action     String   // create | update | delete | publish | upload | login | logout | ...
+  entityType String
+  entityId   String?
+  summary    String
+  meta       String   @default("{}")
+  createdAt  DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model SiteSetting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}

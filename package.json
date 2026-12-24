@@ -1,0 +1,52 @@
+{
+  "name": "hamyar-digital-atelier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HAMYAR DIGITAL ATELIER — premium digital studio website and admin platform",
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 3300",
+    "build": "prisma generate && next build",
+    "start": "next start -H 127.0.0.1 -p 3300",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "db:push": "prisma db push",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:reset-demo": "tsx prisma/seed.ts --reset-demo",
+    "assets:generate": "tsx scripts/generate-assets.ts",
+    "setup": "prisma generate && prisma db push && tsx prisma/seed.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "e2e:prewarm": "tsx scripts/prewarm.ts",
+    "visual:qa": "tsx scripts/visual-qa.ts"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "bcryptjs": "3.0.3",
+    "image-size": "2.4.0",
+    "lucide-react": "1.96.0",
+    "next": "15.5.31",
+    "qrcode": "^1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.10.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "eslint": "9.39.1",
+    "eslint-config-next": "15.5.31",
+    "prisma": "6.19.3",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}
