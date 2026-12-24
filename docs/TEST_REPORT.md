@@ -70,7 +70,17 @@
 - صفحهٔ `/admin` بدون نشست → **307** به `/admin/login`.
 - ورود حساب `ADMIN` غیرنمایشی روی build تولیدی → ۲۰۰، و `/admin` → ۲۰۰.
 
-## ۴. چه چیزی تست نشده است
+## ۴. CI روی GitHub Actions
+
+مخزن: `https://github.com/khghm/hamyardigital` — ورک‌فلو `CI` (`.github/workflows/ci.yml`) روی هر push به `main` اجرا می‌شود: `npm ci`، `prisma generate`، `prisma db push`، `db:seed`، `typecheck`، `lint`، `npm test`، `npm run build`، نصب Chromium، prewarm، E2E دسکتاپ و موبایل.
+
+- **اجرای اول** (`e12c7ab`، run `51588889057`): **شکست** در مرحلهٔ E2E. مراحل ۱ تا ۱۲ (از جمله ۳۸ تست واحد و build) پاس شدند. در E2E، تست‌های `catalog-card:70` و `portfolio-flow:5` در تلاش اول با پاسخ HTML موقتی سرور dev (هنگام کامپایل مسیرها) شکست خوردند؛ `portfolio-flow:5` در تلاش دوم پاس شد ولی `catalog-card:70` در هر دو تلاش رد شد.
+- **اصلاح** (`88ab0ef`): `apiUpload` در `tests/e2e/helpers.ts` حالا در برابر پاسخ غیر-JSON یا 5xx موقت تا ۳ بار تلاش می‌کند؛ در CI هر تست ۲ بار retry دارد (`retries: process.env.CI ? 2 : 1`)؛ لاگ سرور dev هم هنگام شکست به‌عنوان artifact آپلود می‌شود؛ در ورک‌فلو `.next` پیش از `npm run dev` پاک می‌شود و انتظار سلامت با حلقهٔ `curl` است.
+- **اجرای دوم** (`88ab0ef`، run `51591665582`): **موفق** (`success`). مراحل: `npm ci` ✓، `prisma generate` ✓، `db push` ✓، `db:seed` ✓، `typecheck` ✓، `lint` ✓، `npm test` ✓ (۳۸/۳۸)، `build` ✓، نصب Chromium ✓، E2E ✓ — **دسکتاپ ۲۳/۲۳ در ۳٫۳ دقیقه، موبایل ۳/۳ در ۱۰٫۲ ثانیه**، بدون تست ناپایدار در این اجرا.
+
+نکته: E2E همچنان روی `next dev` اجرا می‌شود چون ورود نمایشی فقط در توسعه مجاز است؛ retryها خطای موقت کامپایل dev را جبران می‌کنند.
+
+## ۵. چه چیزی تست نشده است
 
 - تست بار/فشار و هم‌زمانی بالا (SQLite).
 - Lighthouse / Core Web Vitals و RUM.
