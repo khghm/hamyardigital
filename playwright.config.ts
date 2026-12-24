@@ -7,8 +7,8 @@ export default defineConfig({
   fullyParallel: false,
   workers: 1,
   // next dev compiles routes on demand; a compile that overlaps a request can cause a transient 5xx.
-  // One retry absorbs that dev-only flake (the HTML report marks retried tests).
-  retries: 1,
+  // Retries absorb that dev-only flake (the HTML report marks retried tests). Slow CI runners hit it more often.
+  retries: process.env.CI ? 2 : 1,
   timeout: 120_000,
   expect: { timeout: 15_000 },
   reporter: [["list"], ["html", { outputFolder: "playwright-report", open: "never" }]],

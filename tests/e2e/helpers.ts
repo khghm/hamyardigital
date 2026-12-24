@@ -86,16 +86,37 @@ export async function apiUpload(page: import("@playwright/test").Page, files: { 
     const buffer = fs.readFileSync(f.file);
     const ext = path.extname(f.file).toLowerCase();
     const mimeType = ext === ".pdf" ? "application/pdf" : ext === ".jpg" || ext === ".jpeg" ? "image/jpeg" : "image/png";
-    const res = await page.request.post("/api/media/upload", {
-      headers: CSRF,
-      multipart: {
-        files: { name: f.name || path.basename(f.file), mimeType, buffer },
-        ...(opts.allowPdf ? { allowPdf: "true" } : {}),
-      },
-    });
-    const json = await res.json();
-    if (!res.ok() || !json.ok) throw new Error(`upload failed: ${JSON.stringify(json)}`);
-    results.push(json.data.assets[0]);
+    // next dev can answer with an HTML error page while it compiles routes on demand; retry those transient failures.
+    let lastError = "";
+    let uploaded: { id: string; mimeType: string; url: string } | null = null;
+    for (let attempt = 1; attempt <= 3 && !uploaded; attempt++) {
+      const res = await page.request.post("/api/media/upload", {
+        headers: CSRF,
+        multipart: {
+          files: { name: f.name || path.basename(f.file), mimeType, buffer },
+          ...(opts.allowPdf ? { allowPdf: "true" } : {}),
+        },
+      });
+      const body = await res.text();
+      let json: { ok?: boolean; data?: { assets?: { id: string; mimeType: string; url: string }[] }; error?: string } | null = null;
+      try {
+        json = JSON.parse(body);
+      } catch {
+        lastError = `upload returned non-JSON (HTTP ${res.status()}): ${body.slice(0, 120)}`;
+        await new Promise((r) => setTimeout(r, 2500));
+        continue;
+      }
+      if (res.ok() && json?.ok && json.data?.assets?.[0]) {
+        uploaded = json.data.assets[0];
+        break;
+      }
+      lastError = `upload failed (HTTP ${res.status()}): ${JSON.stringify(json)}`;
+      // 4xx is a deliberate rejection (bad type/size/auth); only 5xx is worth retrying.
+      if (res.status() < 500) break;
+      await new Promise((r) => setTimeout(r, 2500));
+    }
+    if (!uploaded) throw new Error(lastError || "upload failed");
+    results.push(uploaded);
   }
   return results;
 }
