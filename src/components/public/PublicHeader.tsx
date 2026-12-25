@@ -23,7 +23,7 @@ function isActive(pathname: string, href: string) {
   return pathname === href || pathname.startsWith(href + "/");
 }
 
-export function PublicHeader() {
+export function PublicHeader({ logoMediaId = null, brandName = "همیار" }: { logoMediaId?: string | null; brandName?: string } = {}) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -59,7 +59,7 @@ export function PublicHeader() {
       }`}
     >
       <div className="container-x flex h-[var(--header-h)] items-center justify-between gap-4">
-        <Logo />
+        <Logo logoMediaId={logoMediaId} brandName={brandName} />
 
         <nav aria-label="ناوبری اصلی" className="hidden items-center gap-1 lg:flex">
           {NAV.map((item) => {

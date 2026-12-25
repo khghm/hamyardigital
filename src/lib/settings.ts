@@ -87,10 +87,16 @@ function mergeDeep<T>(base: T, patch: unknown): T {
   for (const [key, value] of Object.entries(patch as Record<string, unknown>)) {
     if (!(key in out)) continue; // ignore unknown keys
     const baseValue = out[key];
-    if (baseValue && typeof baseValue === "object" && !Array.isArray(baseValue) && value && typeof value === "object") {
+    const baseIsObj = baseValue !== null && typeof baseValue === "object" && !Array.isArray(baseValue);
+    const valIsObj = value !== null && typeof value === "object" && !Array.isArray(value);
+    if (baseIsObj && valIsObj) {
       out[key] = mergeDeep(baseValue, value);
-    } else if (typeof baseValue === typeof value) {
-      out[key] = value;
+    } else if (!baseIsObj || !valIsObj) {
+      // Allow primitive/null fields to change, including nullable string fields
+      // such as logoMediaId/ogMediaId that move between null and a string id.
+      if (typeof baseValue === typeof value || baseValue === null || value === null || value === undefined) {
+        out[key] = value === undefined ? baseValue : value;
+      }
     }
   }
   return out as T;

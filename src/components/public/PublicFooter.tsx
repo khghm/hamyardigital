@@ -27,7 +27,7 @@ export function PublicFooter({ settings, services }: { settings: SiteSettings; s
       <div className="container-x relative py-14 md:py-20">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Logo tone="light" />
+            <Logo tone="light" logoMediaId={settings.brand.logoMediaId} brandName={settings.brand.nameFa} />
             <p className="mt-5 max-w-sm text-sm leading-7 text-cream/70">{settings.footer.about}</p>
             {socials.length > 0 && (
               <ul className="mt-6 flex flex-wrap gap-2">

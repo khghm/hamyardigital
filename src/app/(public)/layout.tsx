@@ -19,7 +19,7 @@ export default async function PublicLayout({ children }: { children: React.React
       >
         رفتن به محتوای اصلی
       </a>
-      <PublicHeader />
+      <PublicHeader logoMediaId={settings.brand.logoMediaId} brandName={settings.brand.nameFa} />
       <main id="main" className="flex-1">
         {children}
       </main>
