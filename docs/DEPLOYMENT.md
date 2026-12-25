@@ -60,9 +60,27 @@ npm run build
 
 1. در Railway پروژه بسازید و سرویس را به مخزن `khghm/hamyardigital` (شاخهٔ `main`) وصل کنید؛ Railway با دیدن `Dockerfile` همان را build می‌کند.
 2. یک Volume با مسیر اتصال `/var/data` بسازید.
-3. متغیرهای محیطی سرویس را تنظیم کنید: `NODE_ENV=production`، `DATABASE_URL=file:/var/data/hamyar.db`، `STORAGE_DIR=/var/data/storage`، `APP_URL=https://<دامنهٔ سرویس>`، `AUTH_SECRET` (رشتهٔ تصادفی ۶۴ کاراکتری)، `ENABLE_DEMO_ADMIN=false`، `RATE_LIMIT_FACTOR=1`.
+3. متغیرهای محیطی سرویس را تنظیم کنید: `NODE_ENV=production`، `DATABASE_URL=file:/var/data/hamyar.db`، `STORAGE_DIR=/var/data/storage`، `APP_URL=https://hamyar.up.railway.app`، `AUTH_SECRET` (رشتهٔ تصادفی ۶۴ کاراکتری)، `ENABLE_DEMO_ADMIN=false`، `RATE_LIMIT_FACTOR=1`.
 4. برای ساخت ADMIN واقعی در اولین بوت، `ADMIN_PASSWORD` را موقتاً تنظیم کنید (یا بگذارید اسکریپت رمز تصادفی بسازد و آن را یک بار در لاگ استقرار بخوانید) و بعد از اولین استقرار موفق، متغیر `ADMIN_PASSWORD` را حذف کنید.
-5. دامنهٔ عمومی سرویس را با `railway domain` بسازید (یا در داشبورد) و `APP_URL` را با آن هم‌خوان کنید.
+5. دامنهٔ عمومی سرویس را با `railway domain` بسازید (یا در داشبورد) و `APP_URL` را با آن هم‌خوان کنید. برای تغییر نام دامنهٔ رایگان Railway به یک برچسب کوتاه، از `railway domain update <نام-قدیم>.up.railway.app --domain <نام-جدید>` (یا جهش `serviceDomainUpdate` در API) استفاده کنید؛ آدرس قبلی بعد از تغییر کار نمی‌کند.
+
+### استقرار فعلی همیار
+
+| مورد | مقدار |
+| --- | --- |
+| آدرس عمومی سایت | `https://hamyar.up.railway.app` |
+| پروژه / سرویس | `hamyar` / `hamyar` (محیط `production`) |
+| مخزن | `khghm/hamyardigital` — شاخهٔ `main` |
+| دامنهٔ Railway | `hamyar.up.railway.app` (دامنهٔ تولیدشده توسط Railway که نامش کوتاه شده است) |
+| Volume | `hamyar-volume` روی `/var/data` |
+| `APP_URL` | `https://hamyar.up.railway.app` |
+| `DATABASE_URL` | `file:/var/data/hamyar.db` |
+| `STORAGE_DIR` | `/var/data/storage` |
+| `ENABLE_DEMO_ADMIN` | `false` |
+
+- استقرار خودکار از GitHub غیرفعال است؛ پس از هر push به `main` باید از داشبورد Railway گزینهٔ «Deploy Latest Commit» را بزنید یا با API جهش `serviceInstanceDeployV2` را با `commitSha` جدید صدا بزنید (`serviceInstanceRedeploy` فقط همان commit قبلی را دوباره اجرا می‌کند).
+- پس از تغییر `APP_URL` یا هر متغیر دیگر، استقرار جدید انجام می‌شود و مقادیر `canonical`، `og:url`، `robots.txt` و `sitemap.xml` با دامنهٔ جدید هم‌خوان می‌شوند.
+- آدرس قدیمی `hamyar-production-d59330bf.up.railway.app` پس از تغییر نام دامنه دیگر پاسخ نمی‌دهد و باید لینک‌ها به `https://hamyar.up.railway.app` به‌روز شوند.
 
 `docker-entrypoint.sh` در اولین بوت (یا وقتی `prisma/schema.prisma` عوض شود) `prisma db push`، seed و `scripts/create-admin.ts` را اجرا می‌کند؛ در بوت‌های بعدی فقط admin را تضمین و سرور را شروع می‌کند تا بیدارشدن از خواب سریع باشد. برای اجرای اجباری دوبارهٔ این مراحل، `FORCE_BOOTSTRAP=1` را تنظیم کنید.
 
