@@ -329,6 +329,13 @@ details.faq-item summary::-webkit-details-marker { display: none; }
 details.faq-item[open] .faq-plus { transform: rotate(45deg); }
 .faq-plus { transition: transform 0.25s var(--ease-out-soft); }
 
+/* Hero featured carousel caption */
+.hero-caption-enter { animation: heroCaptionIn 0.45s var(--ease-out-soft) both; }
+@keyframes heroCaptionIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 /* Lightbox */
 .lightbox-enter { animation: lightboxIn 0.25s var(--ease-out-soft); }
 @keyframes lightboxIn {

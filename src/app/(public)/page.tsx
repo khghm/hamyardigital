@@ -2,8 +2,8 @@ import Link from "next/link";
 import { ArrowLeft, ArrowUpLeft, Check } from "lucide-react";
 import { ButtonLink } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
-import { MediaImage } from "@/components/ui/MediaImage";
 import { PortfolioCard, pickCardImage } from "@/components/public/PortfolioCard";
+import { HeroFeatured, type HeroFeaturedItem } from "@/components/public/HeroFeatured";
 import { CtaBand } from "@/components/public/CtaBand";
 import { Icon } from "@/components/ui/Icon";
 import { getFeaturedProducts, getIndustries, getPublishedProducts, getServices } from "@/lib/data";
@@ -22,8 +22,26 @@ export default async function HomePage() {
   ]);
 
   const heroProduct = featured[0];
-  const heroImage = heroProduct ? heroProduct.images.find((i) => i.role === "responsive_composition") || pickCardImage(heroProduct) : null;
   const secondary = featured.slice(1, 4);
+  const heroItems: HeroFeaturedItem[] = featured.flatMap((product) => {
+    const image = product.images.find((i) => i.role === "responsive_composition") || pickCardImage(product);
+    if (!image) return [];
+    return [
+      {
+        id: product.id,
+        slug: product.slug,
+        title: product.title,
+        metaLabel: `${getOriginLabel(product.origin)} · ${getProductTypeLabel(product.type)}`,
+        industryName: product.industry?.name || "پروژه استودیو",
+        image: {
+          mediaId: image.media.id,
+          alt: image.alt || `ترکیب نمایشی پروژه ${product.title}`,
+          width: image.media.width,
+          height: image.media.height,
+        },
+      },
+    ];
+  });
 
   return (
     <>
@@ -77,37 +95,8 @@ export default async function HomePage() {
             <Reveal className="relative">
               <div className="relative overflow-hidden rounded-[6px] border border-line bg-paper-2 p-4 md:p-6">
                 <div className="absolute inset-0 bg-dots opacity-40" aria-hidden="true" />
-                {heroProduct && heroImage ? (
-                  <figure className="relative">
-                    <div className="mb-3 flex items-center justify-between gap-2 text-[0.7rem] text-muted">
-                      <span className="inline-flex items-center gap-1.5">
-                        <span className="size-2 rounded-full bg-signal" aria-hidden="true" />
-                        {getOriginLabel(heroProduct.origin)} · {getProductTypeLabel(heroProduct.type)}
-                      </span>
-                      <span className="font-mono tracking-wider" dir="ltr">001 / SELECTED</span>
-                    </div>
-                    <Link href={`/portfolio/${heroProduct.slug}`} className="group block overflow-hidden rounded-[3px] border border-ink/10 shadow-[var(--shadow-frame)]">
-                      <MediaImage
-                        mediaId={heroImage.media.id}
-                        alt={heroImage.alt || `ترکیب نمایشی پروژه ${heroProduct.title}`}
-                        width={heroImage.media.width}
-                        height={heroImage.media.height}
-                        priority
-                        className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]"
-                        sizes="(max-width: 1024px) 100vw, 40vw"
-                      />
-                    </Link>
-                    <figcaption className="mt-4 flex flex-wrap items-end justify-between gap-3">
-                      <div>
-                        <p className="font-display text-lg font-bold leading-snug">{heroProduct.title}</p>
-                        <p className="mt-1 text-xs text-muted">{heroProduct.industry?.name || "پروژه استودیو"}</p>
-                      </div>
-                      <Link href={`/portfolio/${heroProduct.slug}`} className="link-underline text-xs font-semibold">
-                        مطالعه پروژه
-                        <ArrowUpLeft className="size-3.5" aria-hidden="true" />
-                      </Link>
-                    </figcaption>
-                  </figure>
+                {heroItems.length > 0 ? (
+                  <HeroFeatured items={heroItems} />
                 ) : (
                   <div className="relative grid aspect-[4/3] place-items-center">
                     <div className="text-center">
