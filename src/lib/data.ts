@@ -55,11 +55,11 @@ export async function getPublishedProducts(filters: ProductFilters = {}) {
   return { items, total, page, pageSize, pages: Math.max(1, Math.ceil(total / pageSize)) };
 }
 
-export async function getFeaturedProducts(limit = 4) {
+export async function getFeaturedProducts(limit?: number) {
   return prisma.product.findMany({
     where: { status: "published", featured: true },
     orderBy: [{ sortOrder: "asc" }, { publishedAt: "desc" }],
-    take: limit,
+    ...(limit && limit > 0 ? { take: limit } : {}),
     include: { industry: { select: { name: true, slug: true } }, images: { orderBy: { sortOrder: "asc" }, include: { media: true } } },
   });
 }

@@ -177,6 +177,14 @@ export const productStatusSchema = z.object({
   status: z.enum(["draft", "archived"]),
 });
 
+export const productReorderSchema = z.object({
+  ids: z
+    .array(z.string().trim().min(1))
+    .min(1, "فهرست نمونه‌کارها خالی است.")
+    .max(500, "تعداد نمونه‌کارها بیش از حد مجاز است.")
+    .refine((ids) => new Set(ids).size === ids.length, "شناسه نمونه‌کارها تکراری است."),
+});
+
 export const serviceSchema = z.object({
   title: z.string().trim().min(2).max(160),
   slug: z.string().trim().max(100).optional().nullable(),

@@ -16,6 +16,7 @@ const ACTION_LABEL: Record<string, string> = {
   publish: "انتشار",
   unpublish: "لغو انتشار",
   archive: "بایگانی",
+  reorder: "ترتیب نمایش",
   upload: "بارگذاری",
   replace: "جایگزینی",
   login: "ورود",

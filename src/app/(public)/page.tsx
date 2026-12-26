@@ -15,7 +15,7 @@ export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
   const [featured, services, industries, publishedCount] = await Promise.all([
-    getFeaturedProducts(4).catch(() => []),
+    getFeaturedProducts().catch(() => []),
     getServices().catch(() => []),
     getIndustries().catch(() => []),
     getPublishedProducts({ pageSize: 1 }).catch(() => ({ total: 0 })),

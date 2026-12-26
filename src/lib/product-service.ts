@@ -224,6 +224,30 @@ export async function archiveProduct(id: string, userId: string) {
   return updated;
 }
 
+export async function reorderProducts(ids: string[], userId: string) {
+  const products = await prisma.product.findMany({ select: { id: true, sortOrder: true, updatedAt: true } });
+  const byId = new Map(products.map((p) => [p.id, p]));
+  if (ids.length !== products.length || ids.some((id) => !byId.has(id))) {
+    throw new ApiError(409, "فهرست نمونه‌کارها تغییر کرده است. صفحه را دوباره بارگذاری کنید.");
+  }
+  const updates = ids.flatMap((id, index) => {
+    const product = byId.get(id)!;
+    if (product.sortOrder === index) return [];
+    // Keep updatedAt unchanged: reordering must not look like a content edit.
+    return [prisma.product.update({ where: { id }, data: { sortOrder: index, updatedAt: product.updatedAt } })];
+  });
+  if (updates.length) await prisma.$transaction(updates);
+  if (updates.length) {
+    await logActivity({
+      userId,
+      action: "reorder",
+      entityType: "product",
+      summary: `تغییر ترتیب نمایش ${ids.length} نمونه‌کار`,
+    });
+  }
+  return { count: ids.length };
+}
+
 export async function deleteProduct(id: string, userId: string) {
   const product = await prisma.product.findUnique({ where: { id }, select: { id: true, title: true } });
   if (!product) throw new ApiError(404, "محصول پیدا نشد.");

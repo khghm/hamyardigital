@@ -1,9 +1,9 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Archive, CheckCircle2, ExternalLink, Pencil, Plus, Search, Send, Trash2, Undo2, X } from "lucide-react";
+import { Archive, ArrowDown, ArrowUp, CheckCircle2, ExternalLink, Pencil, Plus, Search, Send, Trash2, Undo2, X } from "lucide-react";
 import { ConfirmButton } from "@/components/admin/ConfirmButton";
 import { StatusPill } from "@/components/admin/ui";
 import { apiRequest, ApiClientError, extractErrorList } from "@/lib/client-api";
@@ -45,8 +45,14 @@ export function PortfolioTable({
   const [type, setType] = useState(initialType);
   const [origin, setOrigin] = useState(initialOrigin);
   const [busyId, setBusyId] = useState<string | null>(null);
+  const [reordering, setReordering] = useState(false);
   const [notice, setNotice] = useState("");
   const [error, setError] = useState("");
+
+  // Keep the local list in sync when the server component refreshes (status changes, reorder conflicts, ...).
+  useEffect(() => {
+    setItems(initialItems);
+  }, [initialItems]);
 
   const filtered = useMemo(() => {
     const term = q.trim().toLowerCase();
@@ -58,6 +64,10 @@ export function PortfolioTable({
       return p.title.toLowerCase().includes(term) || p.slug.toLowerCase().includes(term) || (p.industryName || "").toLowerCase().includes(term);
     });
   }, [items, q, status, type, origin]);
+
+  const orderIndexById = useMemo(() => new Map(items.map((it, i) => [it.id, i])), [items]);
+  const isFiltered = q.trim() !== "" || status !== "all" || type !== "all" || origin !== "all";
+  const reorderLocked = isFiltered || reordering;
 
   const counts = useMemo(
     () => ({
@@ -71,6 +81,31 @@ export function PortfolioTable({
 
   function updateRow(id: string, patch: Partial<PortfolioRow>) {
     setItems((prev) => prev.map((p) => (p.id === id ? { ...p, ...patch } : p)));
+  }
+
+  async function move(p: PortfolioRow, dir: -1 | 1) {
+    if (reordering || isFiltered) return;
+    const from = items.findIndex((it) => it.id === p.id);
+    const to = from + dir;
+    if (from < 0 || to < 0 || to >= items.length) return;
+    const previous = items;
+    const next = [...items];
+    [next[from], next[to]] = [next[to], next[from]];
+    setItems(next);
+    setReordering(true);
+    setError("");
+    setNotice("");
+    try {
+      await apiRequest("/api/admin/portfolio/reorder", { method: "POST", body: { ids: next.map((it) => it.id) } });
+      setNotice(`«${p.title}» به ${dir < 0 ? "بالا" : "پایین"} منتقل شد و ترتیب نمایش به‌روزرسانی شد.`);
+      router.refresh();
+    } catch (err) {
+      setItems(previous);
+      setError(err instanceof Error ? err.message : "تغییر ترتیب ناموفق بود.");
+      router.refresh();
+    } finally {
+      setReordering(false);
+    }
   }
 
   async function publish(p: PortfolioRow) {
@@ -180,6 +215,12 @@ export function PortfolioTable({
         </div>
       </div>
 
+      {canWrite && isFiltered && (
+        <p className="mb-3 rounded-[3px] border border-line bg-cream px-3 py-2 text-[0.68rem] leading-5 text-muted">
+          برای تغییر ترتیب نمایش، فیلترها و جست‌وجو را پاک کنید.
+        </p>
+      )}
+
       {filtered.length === 0 ? (
         <div className="rounded-[4px] border border-dashed border-line bg-cream/60 px-6 py-12 text-center">
           <p className="font-display text-lg font-bold">موردی پیدا نشد</p>
@@ -187,9 +228,35 @@ export function PortfolioTable({
         </div>
       ) : (
         <ul className="space-y-2.5">
-          {filtered.map((p) => (
+          {filtered.map((p) => {
+            const orderIndex = orderIndexById.get(p.id) ?? 0;
+            return (
             <li key={p.id} className="rounded-[4px] border border-line bg-paper p-3 transition-colors hover:border-ink/40">
               <div className="flex flex-col gap-3 md:flex-row md:items-center">
+                {canWrite && (
+                  <div className="flex shrink-0 items-center gap-1 md:flex-col" role="group" aria-label={`جابه‌جایی ترتیب «${p.title}»`}>
+                    <button
+                      type="button"
+                      onClick={() => move(p, -1)}
+                      disabled={reorderLocked || orderIndex === 0}
+                      title={isFiltered ? "برای تغییر ترتیب، فیلترها و جست‌وجو را پاک کنید" : "انتقال به بالا"}
+                      aria-label={`انتقال «${p.title}» به بالا`}
+                      className="grid size-8 place-items-center rounded-[2px] border border-line bg-cream text-ink-3 transition-colors hover:border-ink hover:text-ink disabled:cursor-not-allowed disabled:opacity-30"
+                    >
+                      <ArrowUp className="size-3.5" aria-hidden="true" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => move(p, 1)}
+                      disabled={reorderLocked || orderIndex === items.length - 1}
+                      title={isFiltered ? "برای تغییر ترتیب، فیلترها و جست‌وجو را پاک کنید" : "انتقال به پایین"}
+                      aria-label={`انتقال «${p.title}» به پایین`}
+                      className="grid size-8 place-items-center rounded-[2px] border border-line bg-cream text-ink-3 transition-colors hover:border-ink hover:text-ink disabled:cursor-not-allowed disabled:opacity-30"
+                    >
+                      <ArrowDown className="size-3.5" aria-hidden="true" />
+                    </button>
+                  </div>
+                )}
                 <div className="flex min-w-0 flex-1 items-center gap-3">
                   <span className="block h-16 w-24 shrink-0 overflow-hidden rounded-[3px] border border-line bg-paper-2">
                     {p.coverMediaId ? (
@@ -204,6 +271,8 @@ export function PortfolioTable({
                       {p.featured && <span className="rounded-full border border-signal/35 bg-signal/10 px-2 py-0.5 text-[0.6rem] font-semibold text-signal-dark">منتخب</span>}
                     </div>
                     <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[0.68rem] text-muted">
+                      <span className="font-semibold text-ink-3">ترتیب {toFa(orderIndex + 1)}</span>
+                      <span aria-hidden="true">·</span>
                       <span>{PRODUCT_TYPES.find((t) => t.value === p.type)?.label || p.type}</span>
                       <span aria-hidden="true">·</span>
                       <span>{getOriginLabel(p.origin)}</span>
@@ -260,7 +329,8 @@ export function PortfolioTable({
                 </div>
               </div>
             </li>
-          ))}
+            );
+          })}
         </ul>
       )}
       <p className="mt-3 text-[0.68rem] text-muted">{toFa(filtered.length)} مورد از {toFa(items.length)} محصول دیجیتال نمایش داده می‌شود{!canWrite ? " · دسترسی شما فقط مشاهده است" : ""}</p>

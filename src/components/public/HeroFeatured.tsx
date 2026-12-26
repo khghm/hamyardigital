@@ -99,7 +99,7 @@ export function HeroFeatured({ items }: { items: HeroFeaturedItem[] }) {
 
       {count > 1 && (
         <div className="mt-3 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-1" role="group" aria-label="پروژه‌های منتخب">
+          <div className="flex min-w-0 flex-wrap items-center gap-1" role="group" aria-label="پروژه‌های منتخب">
             {items.map((item, i) => (
               <button
                 key={item.id}

@@ -780,7 +780,7 @@ export function ProductForm({
                 <input type="checkbox" checked={featured} onChange={(e) => setFeatured(e.target.checked)} className="mt-1 size-4 accent-[#f14b1a]" />
                 <span>
                   <span className="block font-semibold">پروژه منتخب</span>
-                  <span className="mt-0.5 block text-[0.7rem] leading-5 text-muted">در صفحه اصلی و بالای گالری نمایش داده می‌شود.</span>
+                  <span className="mt-0.5 block text-[0.7rem] leading-5 text-muted">در هیرو صفحه اصلی می‌چرخد و بالای گالری نمونه‌کارها نمایش داده می‌شود.</span>
                 </span>
               </label>
               <div className="grid grid-cols-2 gap-3">

@@ -18,7 +18,7 @@ export default async function AdminPortfolioPage({
   const sp = await searchParams;
 
   const products = await prisma.product.findMany({
-    orderBy: [{ sortOrder: "asc" }, { updatedAt: "desc" }],
+    orderBy: [{ sortOrder: "asc" }, { updatedAt: "desc" }, { id: "asc" }],
     select: {
       id: true,
       title: true,
@@ -55,7 +55,7 @@ export default async function AdminPortfolioPage({
       <AdminPageHeader
         eyebrow="مدیریت نمونه‌کارها"
         title="محصولات دیجیتال"
-        description="وب‌سایت، فروشگاه، وب‌اپلیکیشن، داشبورد، کاتالوگ، کارت ویزیت و سایر محصولات دیجیتال را در یک سیستم یکپارچه مدیریت کنید. هر نوع محصول فرم و جایگاه‌های تصویری اختصاصی دارد."
+        description="وب‌سایت، فروشگاه، وب‌اپلیکیشن، داشبورد، کاتالوگ، کارت ویزیت و سایر محصولات دیجیتال را در یک سیستم یکپارچه مدیریت کنید. ترتیب نمایش نمونه‌کارها در هیرو و گالری را از همین فهرست با دکمه‌های بالا و پایین تغییر دهید."
       />
       <PortfolioTable
         initialItems={rows}
