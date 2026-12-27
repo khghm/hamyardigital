@@ -49,9 +49,9 @@ export default async function HomePage() {
       <section className="relative overflow-hidden border-b border-line">
         <div className="absolute inset-0 bg-grid-paper opacity-40" aria-hidden="true" />
         <div className="container-x relative grid gap-10 pb-14 pt-10 md:pb-20 md:pt-16 lg:grid-cols-12 lg:gap-8 lg:pb-24">
-          <div className="lg:col-span-7 lg:pe-8">
+          <div className="lg:col-span-7 lg:pe-8 xl:col-span-6 xl:pe-6">
             <p className="eyebrow">استودیوی توسعه کسب‌وکار همیار</p>
-            <h1 className="display-1 mt-5">
+            <h1 className="display-1 mt-5 xl:text-[5.5rem] xl:leading-[1.15]">
               تجربه‌های دیجیتال،
               <br />
               <span className="relative inline-block text-signal">
@@ -91,14 +91,14 @@ export default async function HomePage() {
             </dl>
           </div>
 
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-5 xl:col-span-6">
             <Reveal className="relative">
-              <div className="relative overflow-hidden rounded-[6px] border border-line bg-paper-2 p-4 md:p-6">
+              <div className="relative -mx-5 overflow-hidden rounded-none border-x-0 border-line bg-paper-2 sm:mx-0 sm:rounded-[6px] sm:border-x">
                 <div className="absolute inset-0 bg-dots opacity-40" aria-hidden="true" />
                 {heroItems.length > 0 ? (
                   <HeroFeatured items={heroItems} />
                 ) : (
-                  <div className="relative grid aspect-[4/3] place-items-center">
+                  <div className="relative grid aspect-[4/3] place-items-center p-4 md:p-6">
                     <div className="text-center">
                       <p className="font-display text-3xl font-bold text-ink/70">همیار</p>
                       <p className="mt-2 text-xs text-muted">نمونه‌کارها پس از انتشار اینجا نمایش داده می‌شوند.</p>
