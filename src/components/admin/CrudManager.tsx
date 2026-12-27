@@ -333,9 +333,19 @@ export function CrudManager({
                   ))}
                   {canWrite && (
                     <td className="px-3 py-2.5 align-middle">
-                      <button type="button" onClick={() => openEdit(item)} className="inline-flex min-h-8 items-center gap-1 rounded-[2px] border border-line bg-cream px-2.5 text-[0.7rem] font-semibold hover:border-ink">
-                        <Pencil className="size-3" aria-hidden="true" /> ویرایش
-                      </button>
+                      <div className="flex items-center gap-1.5">
+                        <button type="button" onClick={() => openEdit(item)} className="inline-flex min-h-8 items-center gap-1 rounded-[2px] border border-line bg-cream px-2.5 text-[0.7rem] font-semibold hover:border-ink">
+                          <Pencil className="size-3" aria-hidden="true" /> ویرایش
+                        </button>
+                        <ConfirmButton
+                          title={`حذف ${entityLabel}`}
+                          description={`«${truncate(String(item[titleKey] ?? item.name ?? ""), 80)}» برای همیشه حذف می‌شود. در صورت استفاده در بخش‌های دیگر، ابتدا آن ارجاع‌ها را بردارید.`}
+                          confirmLabel="حذف قطعی"
+                          onConfirm={() => remove(item)}
+                          trigger={<><Trash2 className="size-3" aria-hidden="true" /> حذف</>}
+                          triggerClassName="inline-flex min-h-8 items-center gap-1 rounded-[2px] border border-[#b42318]/30 bg-cream px-2.5 text-[0.7rem] font-semibold text-[#b42318] hover:bg-[#b42318]/[0.06]"
+                        />
+                      </div>
                     </td>
                   )}
                 </tr>
