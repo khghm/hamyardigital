@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
 import { ArrowUpLeft, ChevronLeft, ChevronRight } from "lucide-react";
 import { MediaImage } from "@/components/ui/MediaImage";
 
@@ -20,11 +20,26 @@ export type HeroFeaturedItem = {
 };
 
 const ROTATE_MS = 6000;
+/** Horizontal travel before a touch is treated as a drag, not a tap. */
+const SWIPE_LOCK = 10;
+/** Minimum travel to change the slide on release. */
+const SWIPE_THRESHOLD = 48;
+
+type DragState = {
+  pointerId: number;
+  startX: number;
+  startY: number;
+  dx: number;
+  horizontal: boolean | null;
+};
 
 export function HeroFeatured({ items }: { items: HeroFeaturedItem[] }) {
   const count = items.length;
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [dragX, setDragX] = useState(0);
+  const dragRef = useRef<DragState | null>(null);
+  const movedRef = useRef(false);
 
   useEffect(() => {
     if (count <= 1 || paused) return;
@@ -36,6 +51,47 @@ export function HeroFeatured({ items }: { items: HeroFeaturedItem[] }) {
   if (count === 0) return null;
 
   const go = (next: number) => setIndex(((next % count) + count) % count);
+
+  function onTouchDown(event: ReactPointerEvent<HTMLDivElement>) {
+    if (event.pointerType === "mouse" || count <= 1 || dragRef.current) return;
+    dragRef.current = { pointerId: event.pointerId, startX: event.clientX, startY: event.clientY, dx: 0, horizontal: null };
+    movedRef.current = false;
+    // A finger on the image pauses auto-rotation until the touch ends.
+    setPaused(true);
+  }
+
+  function onTouchMove(event: ReactPointerEvent<HTMLDivElement>) {
+    const drag = dragRef.current;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    const dx = event.clientX - drag.startX;
+    const dy = event.clientY - drag.startY;
+    if (drag.horizontal === null) {
+      if (Math.abs(dx) < SWIPE_LOCK && Math.abs(dy) < SWIPE_LOCK) return;
+      drag.horizontal = Math.abs(dx) >= Math.abs(dy);
+      if (!drag.horizontal) {
+        // Vertical gesture: let the page scroll.
+        dragRef.current = null;
+        setDragX(0);
+        setPaused(false);
+        return;
+      }
+    }
+    drag.dx = dx;
+    movedRef.current = Math.abs(dx) > SWIPE_LOCK;
+    setDragX(dx);
+  }
+
+  function endTouch(event: ReactPointerEvent<HTMLDivElement>, cancelled: boolean) {
+    const drag = dragRef.current;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    dragRef.current = null;
+    setDragX(0);
+    setPaused(false);
+    if (!cancelled && movedRef.current && Math.abs(drag.dx) >= SWIPE_THRESHOLD) {
+      // Swipe left brings the next project; swipe right brings the previous one.
+      go(index + (drag.dx < 0 ? 1 : -1));
+    }
+  }
 
   return (
     <div
@@ -49,7 +105,10 @@ export function HeroFeatured({ items }: { items: HeroFeaturedItem[] }) {
       onPointerLeave={(event) => {
         if (event.pointerType === "mouse") setPaused(false);
       }}
-      onFocusCapture={() => setPaused(true)}
+      onFocusCapture={(event) => {
+        // Only keyboard focus pauses rotation; focus from a tap must not stop it.
+        if ((event.target as HTMLElement).matches(":focus-visible")) setPaused(true);
+      }}
       onBlurCapture={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setPaused(false);
       }}
@@ -65,8 +124,17 @@ export function HeroFeatured({ items }: { items: HeroFeaturedItem[] }) {
       </div>
 
       {/* The composition is shown at its natural ratio, edge to edge, so nothing is cropped. */}
-      <div className="relative mt-3 overflow-hidden border-y border-ink/10 bg-ink">
-        <div className="grid">
+      <div
+        className="relative mt-3 touch-pan-y select-none overflow-hidden border-y border-ink/10 bg-ink"
+        onPointerDown={onTouchDown}
+        onPointerMove={onTouchMove}
+        onPointerUp={(event) => endTouch(event, false)}
+        onPointerCancel={(event) => endTouch(event, true)}
+      >
+        <div
+          className={`grid ${dragX === 0 ? "transition-transform duration-300 ease-out" : ""}`}
+          style={dragX === 0 ? undefined : { transform: `translateX(${dragX}px)` }}
+        >
           {items.map((item, i) => {
             const isActive = i === index;
             return (
@@ -80,6 +148,15 @@ export function HeroFeatured({ items }: { items: HeroFeaturedItem[] }) {
                 <Link
                   href={`/portfolio/${item.slug}`}
                   tabIndex={isActive ? undefined : -1}
+                  draggable={false}
+                  onClick={(event) => {
+                    // A swipe must not open the project; only a clean tap navigates.
+                    if (movedRef.current) {
+                      event.preventDefault();
+                      event.stopPropagation();
+                      movedRef.current = false;
+                    }
+                  }}
                   className="group block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-signal"
                 >
                   <MediaImage
